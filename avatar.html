@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoGame - Escolha seu Mestre do Saber</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #0a192f, #06394a);
+            color: #e6eef8;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 20px;
+            overflow: hidden;
+        }
+
+        .gesture-elements {
+            position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+            z-index: 9999; pointer-events: none;
+        }
+        
+        #video { display: none; }
+
+        #hand-cursor {
+            position: absolute; width: 20px; height: 20px; background-color: #f59e0b;
+            border-radius: 50%; border: 2px solid white;
+            box-shadow: 0 0 10px #f59e0b, 0 0 20px #f59e0b;
+            transform: translate(-50%, -50%); transition: transform 0.1s ease-out;
+            opacity: 0;
+        }
+        
+        #back-button {
+            position: fixed;
+            top: 25px;
+            left: 25px;
+            z-index: 100;
+        }
+
+        .container {
+            width: 100%; max-width: 900px; text-align: center;
+        }
+
+        h1 { font-size: 2.5rem; font-weight: 700; color: #f59e0b; margin-bottom: 1rem; }
+        
+        /* --- MUDANÇA AQUI --- */
+        h2 { 
+            font-size: 1.2rem; 
+            color: #cbd5e1; 
+            margin-bottom: 1.5rem; /* Reduzido de 2.5rem */
+            font-weight: 400; 
+        }
+
+        .avatar-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 20px; /* Reduzido de 25px */
+            margin-bottom: 2rem; /* Reduzido de 3rem */
+        }
+
+        .gesture-selectable {
+            background-color: rgba(15, 23, 42, 0.6);
+            border: 2px solid transparent;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* --- MUDANÇA AQUI --- */
+        .avatar-card { 
+            padding: 15px 10px; /* Reduzido de 20px 15px */
+            border-radius: 18px;
+        }
+
+        .selection-progress {
+            position: absolute; bottom: 0; left: 0; height: 5px;
+            width: 0%; background-color: #f59e0b; transition: width 0.1s linear;
+        }
+        
+        .gesture-selectable.hovered {
+            transform: translateY(-8px);
+            border-color: #f59e0b;
+            box-shadow: 0 0 20px rgba(245, 158, 11, 0.3);
+        }
+
+        /* --- MUDANÇA AQUI --- */
+        .avatar-image {
+            width: 60px; 
+            height: 60px; 
+            margin: 0 auto 10px auto; /* Reduzido de 15px */
+            object-fit: contain; 
+            transition: transform 0.3s ease;
+        }
+        .avatar-card.hovered .avatar-image { transform: scale(1.1); }
+
+        .avatar-name { font-weight: 600; font-size: 1.1rem; color: #fff; margin-bottom: 4px; }
+        .avatar-subject { font-size: 0.85rem; color: #cbd5e1; }
+
+        .btn {
+            padding: 12px 30px; border: none; border-radius: 10px;
+            font-size: 1rem; font-weight: 600; font-family: 'Poppins', sans-serif;
+            cursor: pointer; text-decoration: none; display: inline-block;
+            transition: all 0.3s ease;
+        }
+        
+        .btn-secondary {
+            background-color: transparent; color: #f59e0b; border: 2px solid #f59e0b;
+        }
+        
+        #back-button.gesture-selectable {
+            border-radius: 10px;
+            background-color: transparent;
+        }
+        #back-button.gesture-selectable.hovered {
+            background-color: #f59e0b;
+            color: #1f2937;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="gesture-elements">
+        <video id="video"></video>
+        <div id="hand-cursor"></div>
+    </div>
+    
+    <a href="index.html" id="back-button" class="btn btn-secondary gesture-selectable" data-action-type="navigate" data-action-value="index.html">
+        Voltar ao Menu
+        <div class="selection-progress"></div>
+    </a>
+
+    <div class="container">
+        <h1>Escolha seu Mestre do Saber</h1>
+        <h2>Aponte com o dedo indicador para um avatar para selecioná-lo.</h2>
+        <div id="avatar-grid" class="avatar-grid"></div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const avatarGrid = document.getElementById('avatar-grid');
+            const videoElement = document.getElementById('video');
+            const handCursor = document.getElementById('hand-cursor');
+
+            let selectableElements = [];
+            let hoveredElement = null;
+            let hoverStartTime = null;
+            const SELECTION_TIME_MS = 2000;
+
+            const avatars = [
+                 { id: 'historia', name: 'Julio', subject: 'História', img: 'assets/img/julio.png' },
+                { id: 'biologia', name: 'Mayara', subject: 'Biologia', img: 'assets/img/mayara.png' },
+                { id: 'quimica', name: 'Arline', subject: 'Química', img: 'assets/img/arline.png' },
+                { id: 'fisica', name: 'Romulo', subject: 'Física', img: 'assets/img/romulo.png' },
+                { id: 'lingua_portuguesa', name: 'Demetrius', subject: 'Língua Portuguesa', img: 'assets/img/demetrius.png' },
+                { id: 'lingua_portuguesa2', name: 'Marieli', subject: 'Língua Portuguesa', img: 'assets/img/marieli.png' },
+                { id: 'lingua_portuguesa3', name: 'Lucilene', subject: 'Língua Portuguesa', img: 'assets/img/lucilene.png' },
+                { id: 'geografia', name: 'Jesiane', subject: 'Geografia', img: 'assets/img/jesiane.png' },
+                { id: 'matematica', name: 'Anderson', subject: 'Matemática', img: 'assets/img/anderson.png' },
+                { id: 'matematica2', name: 'Márcia', subject: 'Matemática', img: 'assets/img/marcia.png' },
+                { id: 'ingles', name: 'Flávia', subject: 'Inglês', img: 'assets/img/flavia.png' },
+                { id: 'arte', name: 'Marcela', subject: 'Arte', img: 'assets/img/marcela.png' },
+                { id: 'educacao_fisica', name: 'Fabrício', subject: 'Educação Física', img: 'assets/img/fabricio.png' }
+            ];
+            
+            avatars.forEach(avatar => {
+                const card = document.createElement('div');
+                card.className = 'avatar-card gesture-selectable'; 
+                card.dataset.actionType = 'select-avatar';
+                card.dataset.actionValue = avatar.id;
+                
+                card.innerHTML = `
+                    <img src="${avatar.img}" alt="${avatar.name}" class="avatar-image">
+                    <div class="avatar-name">${avatar.name}</div>
+                    <div class="avatar-subject">${avatar.subject}</div>
+                    <div class="selection-progress"></div>
+                `;
+                avatarGrid.appendChild(card);
+            });
+
+            selectableElements = document.querySelectorAll('.gesture-selectable');
+
+            const hands = new Hands({ locateFile: (file) => `https://cdn.jsdelivr.net/npm/@mediapipe/hands/${file}` });
+            hands.setOptions({ maxNumHands: 1, modelComplexity: 1, minDetectionConfidence: 0.6, minTrackingConfidence: 0.6 });
+            hands.onResults(onResults);
+
+            const camera = new Camera(videoElement, {
+                onFrame: async () => await hands.send({ image: videoElement }),
+                width: 640, height: 480
+            });
+            camera.start().catch(err => {
+                console.error("Erro ao iniciar a câmera:", err);
+                alert("Não foi possível acessar a câmera. Por favor, verifique as permissões no seu navegador.");
+            });
+
+            function onResults(results) {
+                handCursor.style.opacity = '0';
+                let foundElement = null;
+                
+                if (results.multiHandLandmarks && results.multiHandLandmarks[0]) {
+                    handCursor.style.opacity = '1';
+                    const landmarks = results.multiHandLandmarks[0];
+                    const controlPoint = landmarks[8];
+                    
+                    const fingerX = (1 - controlPoint.x) * window.innerWidth;
+                    // ALTERADO: Removi a inversão do eixo Y para um controle direto.
+                    const fingerY = controlPoint.y * window.innerHeight;
+                    
+                    handCursor.style.left = `${fingerX}px`;
+                    handCursor.style.top = `${fingerY}px`;
+                    
+                    selectableElements.forEach(element => {
+                        const rect = element.getBoundingClientRect();
+                        if (fingerX > rect.left && fingerX < rect.right && fingerY > rect.top && fingerY < rect.bottom) {
+                            foundElement = element;
+                        }
+                    });
+                }
+                
+                if (foundElement) {
+                    if (hoveredElement !== foundElement) {
+                        hoveredElement = foundElement;
+                        hoverStartTime = Date.now();
+                    } else {
+                        const elapsedTime = Date.now() - hoverStartTime;
+                        const progress = (elapsedTime / SELECTION_TIME_MS) * 100;
+                        const progressBar = foundElement.querySelector('.selection-progress');
+                        if(progressBar) progressBar.style.width = `${Math.min(progress, 100)}%`;
+
+                        if (elapsedTime > SELECTION_TIME_MS) {
+                            if (!document.body.classList.contains('selection-locked')) {
+                                document.body.classList.add('selection-locked');
+                                handCursor.style.transform = 'translate(-50%, -50%) scale(1.5)';
+                                handCursor.style.backgroundColor = '#10b981';
+                                
+                                const actionType = foundElement.dataset.actionType;
+                                const actionValue = foundElement.dataset.actionValue;
+                                
+                                if (actionType === 'select-avatar') {
+                                    window.location.href = `real.html?avatar=${actionValue}`;
+                                } else if (actionType === 'navigate') {
+                                    window.location.href = actionValue;
+                                }
+                            }
+                        }
+                    }
+                } else {
+                    hoveredElement = null;
+                    hoverStartTime = null;
+                }
+
+                selectableElements.forEach(element => {
+                    element.classList.toggle('hovered', element === hoveredElement);
+                    if (element !== hoveredElement) {
+                        const progressBar = element.querySelector('.selection-progress');
+                        if (progressBar) progressBar.style.width = '0%';
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>

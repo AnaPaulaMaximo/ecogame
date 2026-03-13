@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoGame - Aventura Educativa</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="shortcut icon" href="assets/img/icone.ico" type="image/x-icon">
+    <style>
+        /* INÍCIO: ESTILOS COMPLETOS FORNECIDOS POR VOCÊ */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #10b981;
+            --secondary: #3b82f6;
+            --accent: #f59e0b;
+            --danger: #ef4444;
+            --dark: #1f2937;
+            --light: #f9fafb;
+            --grass: #22c55e;
+            --wood: #a16207;
+            --stone: #6b7280;
+            --water: #3b82f6;
+            --transition: all 0.3s ease;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1e3a8a, #065f46);
+            color: var(--light);
+            overflow: hidden;
+            height: 100vh;
+            user-select: none;
+        }
+
+        .screen {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            transition: var(--transition);
+            z-index: 10;
+        }
+
+        /* Menu Screen */
+        .menu-screen {
+            background: radial-gradient(circle at center, rgba(30, 64, 175, 0.9), rgba(6, 95, 70, 0.9)),
+                        url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><defs><pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M 10 0 L 0 0 0 10" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="1"/></pattern></defs><rect width="100" height="100" fill="url(%23grid)"/></svg>');
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .logo {
+            font-size: 5rem;
+            margin-bottom: 1rem;
+            text-shadow: 0 0 20px rgba(16, 185, 129, 0.7);
+            animation: float 3s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .menu-title {
+            font-size: 4rem;
+            font-weight: 800;
+            margin-bottom: 1rem;
+            background: linear-gradient(to right, #10b981, #3b82f6);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .menu-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 3rem;
+            max-width: 800px;
+            opacity: 0.9;
+        }
+
+        .menu-buttons {
+            display: flex;
+            gap: 1.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .btn {
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+            text-decoration: none;
+        }
+
+        .btn-primary {
+            background: linear-gradient(to right, var(--primary), var(--secondary));
+            color: white;
+        }
+
+        .btn-secondary {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            color: white;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+
+        .btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+        }
+
+        .btn:active {
+            transform: translateY(0);
+        }
+        
+        @media (max-width: 768px) {
+            .menu-title {
+                font-size: 2.5rem;
+            }
+            .menu-buttons {
+                flex-direction: column;
+                align-items: center;
+            }
+            .btn {
+                width: 100%;
+                max-width: 300px;
+                justify-content: center;
+            }
+        }
+        /* FIM: ESTILOS COMPLETOS FORNECIDOS POR VOCÊ */
+
+        /* INÍCIO: ESTILOS ADICIONAIS PARA O MODAL DE SELEÇÃO DE MODO */
+        .modal-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.8);
+            backdrop-filter: blur(5px);
+            display: none; /* Inicia oculto */
+            align-items: center;
+            justify-content: center;
+            z-index: 200;
+            padding: 2rem;
+        }
+
+        #mode-select-box {
+            background: linear-gradient(135deg, #1e293b, #334155);
+            border-radius: 20px;
+            padding: 2.5rem;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            position: relative;
+            animation: modalAppear 0.5s ease;
+        }
+        
+        @keyframes modalAppear {
+            from { opacity: 0; transform: scale(0.8) translateY(50px); }
+            to { opacity: 1; transform: scale(1) translateY(0); }
+        }
+
+        .mode-select-title {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 2rem;
+        }
+
+        .mode-selection-container {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+        }
+
+        .mode-card {
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 2rem;
+            width: 300px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: var(--transition);
+            text-decoration: none;
+            color: white;
+        }
+
+        .mode-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.15);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+        }
+
+        .mode-card .icon {
+            font-size: 4rem;
+            margin-bottom: 1rem;
+            color: var(--accent);
+        }
+
+        .mode-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .mode-card p {
+            font-size: 1rem;
+            opacity: 0.8;
+        }
+        
+        .close-modal-btn {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+            opacity: 0.7;
+            transition: var(--transition);
+        }
+        
+        .close-modal-btn:hover {
+            opacity: 1;
+            transform: rotate(90deg);
+        }
+        
+        @media (max-width: 768px) {
+            .mode-selection-container {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+
+        /* */
+        #custom-alert-box {
+            background: linear-gradient(135deg, #1e293b, #334155);
+            border-radius: 20px;
+            padding: 2rem;
+            max-width: 600px;
+            width: 90%;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            text-align: center;
+            animation: modalAppear 0.5s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        #custom-alert-title {
+            font-size: 2rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            color: var(--primary);
+        }
+
+        #custom-alert-message {
+            font-size: 1rem;
+            line-height: 1.6;
+            margin-bottom: 2rem;
+            text-align: left; /* Melhora a legibilidade de listas */
+            white-space: pre-wrap; /* Essencial para manter as quebras de linha do JS */
+            opacity: 0.9;
+            overflow-y: auto; /* Adiciona scroll vertical se necessário */
+            max-height: 60vh; /* Define uma altura máxima para o conteúdo */
+            padding-right: 1rem; /* Espaço para a barra de rolagem */
+        }
+
+        #custom-alert-ok-btn {
+            margin: 0 auto; /* Centraliza o botão OK */
+        }
+        /* */
+
+    </style>
+</head>
+<body>
+    <div id="menu-screen" class="screen menu-screen">
+        <div class="logo">🌍</div>
+        <h1 class="menu-title">EcoGame</h1>
+        <p class="menu-subtitle">Embarque numa aventura educativa sobre sustentabilidade e bioeconomia!</p>
+        
+        <div class="menu-buttons">
+            <button id="start-adventure-button" class="btn btn-primary">
+                <i class="fas fa-play"></i> Iniciar Aventura
+            </button>
+            <a href="ranking.html" class="btn btn-secondary">
+                <i class="fas fa-trophy"></i> Ranking
+            </a>
+            <button id="instructions-button" class="btn btn-secondary">
+                <i class="fas fa-book"></i> Instruções
+            </button>
+            <button id="credits-button" class="btn btn-secondary">
+                <i class="fas fa-info-circle"></i> Créditos
+            </button>
+        </div>
+
+        <div style="margin-top: 3rem; opacity: 0.7;">
+            <p>Feito pelas alunas do 3ºB de Desenvolvimento de Sistemas</p>
+        </div>
+    </div>
+
+    <div id="mode-selection-overlay" class="modal-overlay">
+        <div id="mode-select-box">
+            <button id="close-modal-button" class="close-modal-btn">&times;</button>
+            <h2 class="mode-select-title">Escolha o Modo de Jogo</h2>
+            <div class="mode-selection-container">
+                <a href="avatar.html" class="mode-card">
+                    <div class="icon"><i class="fas fa-camera"></i></div>
+                    <h3>Jogo Real</h3>
+                    <p>Use os movimentos da sua mão, capturados pela câmera, para controlar o personagem.</p>
+                </a>
+                <a href="virtual.html" class="mode-card">
+                    <div class="icon"><i class="fas fa-gamepad"></i></div>
+                    <h3>Jogo Virtual</h3>
+                    <p>Colete sementes do conhecimento e transforme o mundo!</p>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div id="custom-alert-overlay" class="modal-overlay">
+        <div id="custom-alert-box">
+            <h2 id="custom-alert-title"></h2>
+            <p id="custom-alert-message"></p>
+            <button id="custom-alert-ok-btn" class="btn btn-primary">OK</button>
+        </div>
+    </div>
+    <script>
+        const startAdventureBtn = document.getElementById('start-adventure-button');
+        const creditsButton = document.getElementById('credits-button');
+        const instructionsButton = document.getElementById('instructions-button');
+        const modeSelectionOverlay = document.getElementById('mode-selection-overlay');
+        const closeModalBtn = document.getElementById('close-modal-button');
+
+        // NOVO: Seletores para o modal de alerta personalizado
+        const customAlertOverlay = document.getElementById('custom-alert-overlay');
+        const customAlertTitle = document.getElementById('custom-alert-title');
+        const customAlertMessage = document.getElementById('custom-alert-message');
+        const customAlertOkBtn = document.getElementById('custom-alert-ok-btn');
+
+        startAdventureBtn.addEventListener('click', () => {
+            modeSelectionOverlay.style.display = 'flex';
+        });
+
+        closeModalBtn.addEventListener('click', () => {
+            modeSelectionOverlay.style.display = 'none';
+        });
+
+        modeSelectionOverlay.addEventListener('click', (event) => {
+            if (event.target === modeSelectionOverlay) {
+                modeSelectionOverlay.style.display = 'none';
+            }
+        });
+
+        // NOVO: Função para exibir o modal personalizado
+        function showCustomAlert(title, message) {
+            customAlertTitle.innerText = title;
+            customAlertMessage.innerText = message;
+            customAlertOverlay.style.display = 'flex';
+        }
+
+        // NOVO: Event listener para fechar o modal personalizado com o botão OK
+        customAlertOkBtn.addEventListener('click', () => {
+            customAlertOverlay.style.display = 'none';
+        });
+
+        // NOVO: Event listener para fechar o modal clicando fora da caixa
+        customAlertOverlay.addEventListener('click', (event) => {
+            if (event.target === customAlertOverlay) {
+                customAlertOverlay.style.display = 'none';
+            }
+        });
+
+        // ALTERADO: A função showCredits agora chama o modal personalizado
+        function showCredits() {
+            const title = "CRÉDITOS DO ECOGAME";
+            const message = "Desenvolvido com ❤️ para promover a educação ambiental\n\n" +
+                          "🎨 Design e Programação: EcoGame Team\n" +
+                          "📚 Conteúdo Educativo: Baseado em estudos sobre bioeconomia e futuro sustentável\n\n" +
+                          "Agradecimentos especiais a todos os educadores\n" +
+                          "que inspiram as futuras gerações a cuidar do nosso planeta!";
+            showCustomAlert(title, message);
+        }
+
+        creditsButton.addEventListener('click', showCredits);
+
+        // ALTERADO: O botão de instruções agora chama o modal personalizado com as instruções completas
+        instructionsButton.addEventListener('click', () => {
+            const title = "INSTRUÇÕES DO ECOGAME";
+            const message = "🎯 OBJETIVO:\n" +
+                          "- Colete todas as sementes do conhecimento.\n" +
+                          "- Responda corretamente às perguntas sobre sustentabilidade.\n" +
+                          "- Aumente o nível ambiental do planeta.\n" +
+                          "_______\n" +
+                          "🎮 MODO VIRTUAL (Teclado):\n" +
+                          "- Mover: A / D ou Setas Esquerda / Direita\n" +
+                          "- Pular: W / Espaço ou Seta para Cima\n" +
+                          "- Pausar: ESC\n" +
+                          "_______\n" +
+                          "📸 MODO REAL (Câmera):\n" +
+                          "- Movimento: Mova sua mão direita (com o dedo indicador estendido) na frente da câmera para controlar a posição do personagem.\n" +
+                          "- Seleção de Itens (Menus/Respostas): Aponte para um botão e mantenha a posição por alguns segundos para ativá-lo. Uma barra de progresso indicará a seleção.\n" +
+                          "- Coletar Sementes: Aproxime-se de uma semente e faça um gesto de \"pinça\" (unindo o polegar e o indicador) para coletá-la.\n\n" +
+                          "Boa sorte em sua missão sustentável! 🌍";
+            showCustomAlert(title, message);
+        });
+    </script>
+    <script src="ranking.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,2138 @@
+{
+  "lingua_portuguesa": [
+    {
+      "pergunta": "Qual é o principal objetivo de um texto argumentativo sobre bioeconomia e desenvolvimento sustentável?",
+      "alternativas": [
+        "Apresentar dados estatísticos sem análise",
+        "Narrar uma história fictícia sobre sustentabilidade",
+        "Defender um ponto de vista com argumentos fundamentados",
+        "Descrever processos químicos detalhadamente"
+      ],
+      "resposta_correta": "Defender um ponto de vista com argumentos fundamentados",
+      "dica": "Lembre-se que um texto argumentativo busca convencer o leitor através de ideias bem fundamentadas, e não apenas apresentar informações soltas."
+    },
+    {
+      "pergunta": "Ao analisar um discurso sobre sustentabilidade, qual aspecto deve ser priorizado?",
+      "alternativas": [
+        "A beleza estética das palavras utilizadas",
+        "A estrutura argumentativa e os recursos persuasivos",
+        "A velocidade da fala do orador",
+        "O sotaque regional do locutor"
+      ],
+      "resposta_correta": "A estrutura argumentativa e os recursos persuasivos",
+      "dica": "Foque em como o discurso é construído para persuadir, não apenas na forma como é apresentado."
+    },
+    {
+      "pergunta": "Num debate sobre políticas ambientais, qual estratégia é mais eficaz para contra-argumentar?",
+      "alternativas": [
+        "Atacar pessoalmente o oponente",
+        "Usar dados consistentes e refutar argumentos específicos",
+        "Falar mais alto que os outros participantes",
+        "Repetir várias vezes o mesmo ponto"
+      ],
+      "resposta_correta": "Usar dados consistentes e refutar argumentos específicos",
+      "dica": "Contra-argumentar com fatos e dados específicos é sempre mais eficaz do que ataques pessoais."
+    },
+    {
+      "pergunta": "Na produção de um artigo sobre bioeconomia, qual elemento NÃO é essencial?",
+      "alternativas": [
+        "Tese clara e bem definida",
+        "Argumentação coerente e fundamentada",
+        "Opiniões pessoais sem embasamento",
+        "Conclusão que sintetiza as ideias principais"
+      ],
+      "resposta_correta": "Opiniões pessoais sem embasamento",
+      "dica": "Em textos acadêmicos, opiniões devem sempre ser respaldadas por evidências e argumentos sólidos."
+    },
+    {
+      "pergunta": "Qual característica é fundamental para uma notícia sobre sustentabilidade ser considerada confiável?",
+      "alternativas": [
+        "Tom sensacionalista",
+        "Fontes verificáveis e especialistas citados",
+        "Opiniões polarizadas extremas",
+        "Linguagem excessivamente técnica"
+      ],
+      "resposta_correta": "Fontes verificáveis e especialistas citados",
+      "dica": "Sempre verifique as fontes e a credibilidade dos especialistas citados em notícias sobre sustentabilidade."
+    },
+    {
+      "pergunta": "Num texto argumentativo sobre responsabilidade social, qual destes argumentos seria mais forte?",
+      "alternativas": [
+        "'Todo mundo sabe que as empresas devem ser responsáveis'",
+        "'Estudos mostram que empresas com práticas sustentáveis têm melhor desempenho financeiro'",
+        "'Eu acho que as empresas deveriam ser mais legais'",
+        "'Minha opinião é que sustentabilidade é importante'"
+      ],
+      "resposta_correta": "'Estudos mostram que empresas com práticas sustentáveis têm melhor desempenho financeiro'",
+      "dica": "Argumentos baseados em evidências concretas são sempre mais convincentes do que opiniões pessoais."
+    },
+    {
+      "pergunta": "Qual é a função principal da introdução em um texto sobre impactos da bioeconomia?",
+      "alternativas": [
+        "Apresentar todos os dados estatísticos",
+        "Contextualizar o tema e apresentar a tese",
+        "Desenvolver os argumentos principais",
+        "Concluir o raciocínio"
+      ],
+      "resposta_correta": "Contextualizar o tema e apresentar a tese",
+      "dica": "A introdução serve como uma 'porta de entrada' para o texto, apresentando o tema e o ponto de vista que será defendido."
+    },
+    {
+      "pergunta": "Ao analisar um artigo científico sobre sustentabilidade, qual elemento indica credibilidade?",
+      "alternativas": [
+        "Uso excessivo de adjetivos",
+        "Referências bibliográficas atualizadas",
+        "Opiniões pessoais do autor",
+        "Linguagem poética e metafórica"
+      ],
+      "resposta_correta": "Referências bibliográficas atualizadas",
+      "dica": "Artigos científicos confiáveis sempre citam fontes especializadas e atualizadas que sustentam suas pesquisas."
+    },
+    {
+      "pergunta": "Num debate oral, qual postura contribui para um diálogo produtivo sobre políticas ambientais?",
+      "alternativas": [
+        "Interromper frequentemente os outros",
+        "Escutar ativamente e responder aos pontos levantados",
+        "Manter-se inflexível em todas as posições",
+        "Ignorar argumentos contrários"
+      ],
+      "resposta_correta": "Escutar ativamente e responder aos pontos levantados",
+      "dica": "Um bom debatedor sabe ouvir tanto quanto falar, respondendo diretamente aos argumentos apresentados."
+    },
+    {
+      "pergunta": "Qual destes recursos NÃO é adequado para um texto argumentativo sobre bioeconomia?",
+      "alternativas": [
+        "Dados de pesquisas científicas",
+        "Argumentos de autoridade",
+        "Falácias argumentativas",
+        "Evidências estatísticas"
+      ],
+      "resposta_correta": "Falácias argumentativas",
+      "dica": "Falácias são raciocínios enganosos que parecem válidos, mas comprometem a qualidade do argumento."
+    },
+    {
+      "pergunta": "Na análise de um discurso político sobre meio ambiente, o que deve ser observado?",
+      "alternativas": [
+        "Apenas o conteúdo explícito",
+        "Conteúdo explícito, implícito e a intencionalidade",
+        "Somente a aparência do orador",
+        "Apenas o tempo de duração do discurso"
+      ],
+      "resposta_correta": "Conteúdo explícito, implícito e a intencionalidade",
+      "dica": "Um discurso político deve ser analisado em suas múltiplas camadas: o que é dito, o que é sugerido e qual a real intenção."
+    },
+    {
+      "pergunta": "Qual é a principal vantagem do debate oral sobre políticas ambientais?",
+      "alternativas": [
+        "A possibilidade de confronto direto de ideias",
+        "A ausência de necessidade de preparação",
+        "A garantia de consenso entre os participantes",
+        "A eliminação de discordâncias"
+      ],
+      "resposta_correta": "A possibilidade de confronto direto de ideias",
+      "dica": "Debates permitem que diferentes perspectivas sejam confrontadas em tempo real, enriquecendo a discussão."
+    },
+    {
+      "pergunta": "Na produção de textos sobre desenvolvimento sustentável, qual abordagem é mais eficaz?",
+      "alternativas": [
+        "Visão unilateral e dogmática",
+        "Abordagem multidimensional e crítica",
+        "Linguagem excessivamente técnica",
+        "Foco exclusivo em aspectos econômicos"
+      ],
+      "resposta_correta": "Abordagem multidimensional e crítica",
+      "dica": "O desenvolvimento sustentável envolve aspectos econômicos, sociais e ambientais - uma abordagem multidimensional é essencial."
+    },
+    {
+      "pergunta": "Qual destes elementos NÃO caracteriza um bom texto argumentativo?",
+      "alternativas": [
+        "Coesão e coerência",
+        "Progressão temática",
+        "Argumentos desconexos",
+        "Estratégias persuasivas"
+      ],
+      "resposta_correta": "Argumentos desconexos",
+      "dica": "Um bom texto argumentativo apresenta ideias conectadas logicamente, formando uma linha de raciocínio clara."
+    },
+    {
+      "pergunta": "Ao analisar notícias sobre sustentabilidade, qual fator é crucial para avaliar sua veracidade?",
+      "alternativas": [
+        "Número de compartilhamentos nas redes sociais",
+        "Confirmação por múltiplas fontes independentes",
+        "Tom alarmista da manchete",
+        "Popularidade do veículo de comunicação"
+      ],
+      "resposta_correta": "Confirmação por múltiplas fontes independentes",
+      "dica": "A confiabilidade de uma notícia aumenta quando a mesma informação é confirmada por diferentes fontes especializadas."
+    },
+    {
+      "pergunta": "Qual figura de linguagem é utilizada na frase 'A natureza pede socorro'?",
+      "alternativas": [
+        "Metáfora",
+        "Hipérbole",
+        "Personificação (Prosopopeia)",
+        "Eufemismo"
+      ],
+      "resposta_correta": "Personificação (Prosopopeia)",
+      "dica": "Pense em qual recurso atribui características humanas a seres inanimados ou irracionais."
+    }
+  ],
+  "quimica": [
+    {
+      "pergunta": "Qual é a principal reação química envolvida na produção de biodiesel?",
+      "alternativas": [
+        "Fotossíntese",
+        "Transesterificação",
+        "Fermentação alcoólica",
+        "Eletrólise"
+      ],
+      "resposta_correta": "Transesterificação",
+      "dica": "Pense na reação que transforma óleos vegetais em ésteres, que são a base do biodiesel."
+    },
+    {
+      "pergunta": "O que caracteriza um material biodegradável?",
+      "alternativas": [
+        "Não pode ser reciclado",
+        "Decompõe-se naturalmente por ação biológica",
+        "É sempre mais caro que os convencionais",
+        "Mantém-se intacto por séculos"
+      ],
+      "resposta_correta": "Decompõe-se naturalmente por ação biológica",
+      "dica": "Lembre-se que 'bio' significa vida e 'degradar' significa decompor - materiais biodegradáveis são decompostos por organismos vivos."
+    },
+    {
+      "pergunta": "Qual processo químico é fundamental na produção de biogás?",
+      "alternativas": [
+        "Digestão anaeróbia",
+        "Combustão completa",
+        "Polimerização",
+        "Saponificação"
+      ],
+      "resposta_correta": "Digestão anaeróbia",
+      "dica": "O biogás é produzido pela decomposição de matéria orgânica na ausência de oxigênio - pense em 'anaeróbio' como 'sem ar'."
+    },
+    {
+      "pergunta": "Na produção de etanol a partir da cana-de-açúcar, qual processo é utilizado?",
+      "alternativas": [
+        "Craqueamento catalítico",
+        "Fermentação por leveduras",
+        "Eletrólise da água",
+        "Hidrogenação"
+      ],
+      "resposta_correta": "Fermentação por leveduras",
+      "dica": "O etanol é produzido a partir do açúcar através de microorganismos, assim como na produção de bebidas alcoólicas."
+    },
+    {
+      "pergunta": "O que é reciclagem química?",
+      "alternativas": [
+        "Separação manual de resíduos",
+        "Processo que transforma resíduos em novos produtos químicos",
+        "Incineração de lixo",
+        "Apenas a reutilização de materiais"
+      ],
+      "resposta_correta": "Processo que transforma resíduos em novos produtos químicos",
+      "dica": "Diferente da reciclagem mecânica, a reciclagem química altera a estrutura molecular dos materiais."
+    },
+    {
+      "pergunta": "Qual vantagem os biocombustíveis apresentam em relação aos combustíveis fósseis?",
+      "alternativas": [
+        "São mais densos energeticamente",
+        "Têm balanço neutro de carbono",
+        "Não emitem poluentes na combustão",
+        "São mais baratos sempre"
+      ],
+      "resposta_correta": "Têm balanço neutro de carbono",
+      "dica": "Pense no ciclo do carbono: as plantas absorvem CO₂ durante o crescimento, compensando as emissões da queima."
+    },
+    {
+      "pergunta": "Qual elemento NÃO é comumente encontrado na composição do biogás?",
+      "alternativas": [
+        "Metano (CH₄)",
+        "Dióxido de carbono (CO₂)",
+        "Nitrogênio (N₂)",
+        "Chumbo (Pb)"
+      ],
+      "resposta_correta": "Chumbo (Pb)",
+      "dica": "O biogás é composto principalmente por gases resultantes da decomposição orgânica, não por metais pesados."
+    },
+    {
+      "pergunta": "O que são bioplásticos?",
+      "alternativas": [
+        "Plásticos feitos exclusivamente de petróleo",
+        "Plásticos derivados de fontes renováveis como amido ou celulose",
+        "Plásticos que não derretem com o calor",
+        "Plásticos coloridos artificialmente"
+      ],
+      "resposta_correta": "Plásticos derivados de fontes renováveis como amido ou celulose",
+      "dica": "O prefixo 'bio' indica origem biológica, não necessariamente biodegradabilidade."
+    },
+    {
+      "pergunta": "Qual processo químico é usado no reaproveitamento de óleos vegetais para biodiesel?",
+      "alternativas": [
+        "Pirólise",
+        "Transesterificação com metanol ou etanol",
+        "Destilação fracionada",
+        "Oxidação"
+      ],
+      "resposta_correta": "Transesterificação com metanol ou etanol",
+      "dica": "Este processo transforma os triglicerídeos do óleo em ésteres metílicos ou etílicos (biodiesel)."
+    },
+    {
+      "pergunta": "Qual a principal diferença entre biodiesel e diesel mineral?",
+      "alternativas": [
+        "O biodiesel é mais poluente",
+        "O biodiesel é de origem renovável",
+        "O diesel mineral é biodegradável",
+        "Não há diferenças significativas"
+      ],
+      "resposta_correta": "O biodiesel é de origem renovável",
+      "dica": "Pense na origem: um vem de plantas (renovável), o outro de petróleo (não renovável)."
+    },
+    {
+      "pergunta": "O que significa o termo 'química verde'?",
+      "alternativas": [
+        "Uso exclusivo de produtos naturais",
+        "Desenvolvimento de processos químicos menos poluentes",
+        "Química que usa apenas corantes verdes",
+        "Estudo de plantas medicinais"
+      ],
+      "resposta_correta": "Desenvolvimento de processos químicos menos poluentes",
+      "dica": "A química verde busca minimizar o impacto ambiental em todas as etapas dos processos químicos."
+    },
+    {
+      "pergunta": "Qual destes NÃO é um exemplo de material biodegradável?",
+      "alternativas": [
+        "Plástico de amido de milho",
+        "Polietileno convencional",
+        "Papel",
+        "Madeira"
+      ],
+      "resposta_correta": "Polietileno convencional",
+      "dica": "Plásticos convencionais derivados do petróleo podem levar centenas de anos para se decompor."
+    },
+    {
+      "pergunta": "Na produção de etanol de segunda geração, qual material é utilizado?",
+      "alternativas": [
+        "Apenas sacarose da cana",
+        "Resíduos lignocelulósicos",
+        "Petróleo",
+        "Gás natural"
+      ],
+      "resposta_correta": "Resíduos lignocelulósicos",
+      "dica": "Etanol de 2ª geração usa partes da planta que não são alimentos, como bagaço e palha."
+    },
+    {
+      "pergunta": "Qual é o principal componente do biogás?",
+      "alternativas": [
+        "Dióxido de carbono",
+        "Nitrogênio",
+        "Metano",
+        "Oxigênio"
+      ],
+      "resposta_correta": "Metano",
+      "dica": "O metano é o componente combustível do biogás, responsável por seu valor energético."
+    },
+    {
+      "pergunta": "O que é compostagem?",
+      "alternativas": [
+        "Processo de reciclagem de metais",
+        "Decomposição controlada de matéria orgânica",
+        "Incineração de resíduos perigosos",
+        "Separação de lixo seco e molhado"
+      ],
+      "resposta_correta": "Decomposição controlada de matéria orgânica",
+      "dica": "A compostagem transforma restos orgânicos em adubo através da ação de microorganismos."
+    },
+    {
+        "pergunta": "Qual destes gases NÃO é considerado um Gás de Efeito Estufa (GEE) primário?",
+        "alternativas": [
+          "Dióxido de Carbono (CO₂)",
+          "Metano (CH₄)",
+          "Óxido Nitroso (N₂O)",
+          "Oxigênio (O₂)"
+        ],
+        "resposta_correta": "Oxigênio (O₂)",
+        "dica": "Lembre-se dos gases que retêm calor na atmosfera. O oxigênio é essencial para a respiração, mas não retém calor significativamente."
+      }
+  ],
+  "matematica": [
+    {
+      "pergunta": "Qual medida estatística é mais adequada para representar o consumo médio de energia de uma população?",
+      "alternativas": [
+        "Moda",
+        "Mediana",
+        "Média aritmética",
+        "Desvio padrão"
+      ],
+      "resposta_correta": "Média aritmética",
+      "dica": "Quando falamos em 'consumo médio', estamos nos referindo à média aritmética dos consumos individuais."
+    },
+    {
+      "pergunta": "Num modelo matemático de crescimento sustentável, qual função geralmente representa melhor esse crescimento?",
+      "alternativas": [
+        "Função exponencial ilimitada",
+        "Função logística (curva S)",
+        "Função linear constante",
+        "Função quadrática"
+      ],
+      "resposta_correta": "Função logística (curva S)",
+      "dica": "O crescimento sustentável tem limites - começa devagar, acelera e depois estabiliza, formando uma curva em S."
+    },
+    {
+      "pergunta": "Como se calcula a eficiência energética de um sistema?",
+      "alternativas": [
+        "Energia útil / Energia total consumida",
+        "Energia total consumida / Energia útil",
+        "Custo da energia / Energia produzida",
+        "Energia perdida / Energia total"
+      ],
+      "resposta_correta": "Energia útil / Energia total consumida",
+      "dica": "Pense em eficiência como 'o que você ganha' dividido por 'o que você gasta' - sempre menor ou igual a 1."
+    },
+    {
+      "pergunta": "Qual conceito matemático é usado para prever impactos ambientais futuros?",
+      "alternativas": [
+        "Geometria euclidiana",
+        "Modelagem matemática",
+        "Aritmética básica",
+        "Teoria dos conjuntos"
+      ],
+      "resposta_correta": "Modelagem matemática",
+      "dica": "Modelos matemáticos usam equações para simular cenários futuros baseados em dados atuais."
+    },
+    {
+      "pergunta": "O que representa o coeficiente de correlação em estatísticas ambientais?",
+      "alternativas": [
+        "A causalidade entre duas variáveis",
+        "A intensidade da relação entre duas variáveis",
+        "A diferença média entre grupos",
+        "A variabilidade dos dados"
+      ],
+      "resposta_correta": "A intensidade da relação entre duas variáveis",
+      "dica": "Correlação mede se duas variáveis variam juntas, mas cuidado: correlação não significa causalidade!"
+    },
+    {
+      "pergunta": "Qual cálculo é usado para determinar a pegada de carbono?",
+      "alternativas": [
+        "Soma das emissões de gases de efeito estufa",
+        "Média de consumo de água",
+        "Produto do lixo gerado",
+        "Divisão da população por área"
+      ],
+      "resposta_correta": "Soma das emissões de gases de efeito estufa",
+      "dica": "A pegada de carbono é uma soma de todas as emissões diretas e indiretas de CO₂ equivalente."
+    },
+    {
+      "pergunta": "Na análise de dados sobre poluição, qual gráfico é mais adequado para mostrar a evolução temporal?",
+      "alternativas": [
+        "Gráfico de pizza",
+        "Gráfico de linhas",
+        "Gráfico de barras horizontais",
+        "Diagrama de Venn"
+      ],
+      "resposta_correta": "Gráfico de linhas",
+      "dica": "Gráficos de linha são ideais para mostrar tendências e variações ao longo do tempo."
+    },
+    {
+      "pergunta": "O que é taxa de crescimento sustentável?",
+      "alternativas": [
+        "Crescimento máximo possível",
+        "Crescimento que pode ser mantido sem esgotar recursos",
+        "Crescimento exponencial contínuo",
+        "Crescimento zero"
+      ],
+      "resposta_correta": "Crescimento que pode ser mantido sem esgotar recursos",
+      "dica": "Pense em um crescimento que não comprometa a capacidade das gerações futuras."
+    },
+    {
+      "pergunta": "Qual indicador mede a desigualdade na distribuição de recursos?",
+      "alternativas": [
+        "Coeficiente de Gini",
+        "Média aritmética",
+        "Mediana",
+        "Moda"
+      ],
+      "resposta_correta": "Coeficiente de Gini",
+      "dica": "O coeficiente de Gini varia de 0 (igualdade perfeita 1 (desigualdade máxima)."
+    },
+    {
+      "pergunta": "Como se calcula o retorno sobre investimento (ROI) em projetos sustentáveis?",
+      "alternativas": [
+        "(Ganho - Investimento) / Investimento",
+        "Investimento / Ganho",
+        "Ganho × Investimento",
+        "Ganho - Investimento"
+      ],
+      "resposta_correta": "(Ganho - Investimento) / Investimento",
+      "dica": "ROI mostra o percentual de retorno sobre o capital investido - quanto maior, melhor o investimento."
+    },
+    {
+      "pergunta": "O que representa uma função de produção na economia sustentável?",
+      "alternativas": [
+        "A relação entre insumos e produtos",
+        "O custo de oportunidade",
+        "A taxa de juros",
+        "A inflação"
+      ],
+      "resposta_correta": "A relação entre insumos e produtos",
+      "dica": "A função de produção mostra quanto produto pode ser obtido com determinada combinação de recursos."
+    },
+    {
+      "pergunta": "Qual tipo de amostragem é mais adequado para pesquisas sobre consumo energético?",
+      "alternativas": [
+        "Amostragem por conveniência",
+        "Amostragem aleatória estratificada",
+        "Amostragem intencional",
+        "Amostragem por voluntários"
+      ],
+      "resposta_correta": "Amostragem aleatória estratificada",
+      "dica": "Este método garante que diferentes grupos da população (estratos) sejam representados proporcionalmente."
+    },
+    {
+      "pergunta": "O que mede o índice de desenvolvimento sustentável?",
+      "alternativas": [
+        "Apenas crescimento econômico",
+        "Progresso integrando aspectos econômicos, sociais e ambientais",
+        "Exclusivamente preservação ambiental",
+        "Somente igualdade social"
+      ],
+      "resposta_correta": "Progresso integrando aspectos econômicos, sociais e ambientais",
+      "dica": "Desenvolvimento sustentável considera os 'três pilares': economia, sociedade e meio ambiente."
+    },
+    {
+      "pergunta": "Qual cálculo é usado para determinar a vida útil de recursos não renováveis?",
+      "alternativas": [
+        "Reservas / Consumo anual",
+        "Consumo anual / Reservas",
+        "Reservas × Consumo anual",
+        "Consumo anual - Reservas"
+      ],
+      "resposta_correta": "Reservas / Consumo anual",
+      "dica": "Este cálculo dá o número de anos que as reservas durarão ao ritmo atual de consumo."
+    },
+    {
+      "pergunta": "Na análise de ciclo de vida de produtos, qual abordagem matemática é utilizada?",
+      "alternativas": [
+        "Análise de sistemas complexos",
+        "Cálculo de derivadas simples",
+        "Geometria analítica",
+        "Trigonometria"
+      ],
+      "resposta_correta": "Análise de sistemas complexos",
+      "dica": "A análise de ciclo de vida considera todas as etapas: extração, produção, uso e descarte - um sistema complexo."
+    },
+    {
+        "pergunta": "Se uma cidade reduziu seu consumo de água em 15% e antes consumia 200 milhões de litros por dia, qual o novo consumo diário?",
+        "alternativas": [
+          "170 milhões de litros",
+          "185 milhões de litros",
+          "30 milhões de litros",
+          "230 milhões de litros"
+        ],
+        "resposta_correta": "170 milhões de litros",
+        "dica": "Calcule quanto é 15% de 200 milhões e subtraia esse valor do consumo original."
+      }
+  ],
+  "ingles": [
+    {
+      "pergunta": "What does 'bioeconomy' mean?",
+      "alternativas": [
+        "Economy based on fossil fuels",
+        "Economy based on biological resources",
+        "Economy without money",
+        "Digital economy"
+      ],
+      "resposta_correta": "Economy based on biological resources",
+      "dica": "Remember that 'bio-' prefix refers to living organisms and biological processes."
+    },
+    {
+      "pergunta": "Which term refers to the ability to meet present needs without compromising future generations?",
+      "alternativas": [
+        "Economic growth",
+        "Sustainability",
+        "Globalization",
+        "Industrialization"
+      ],
+      "resposta_correta": "Sustainability",
+      "dica": "This concept balances current development with preservation for the future."
+    },
+    {
+      "pergunta": "What is the main goal of the Paris Agreement?",
+      "alternativas": [
+        "Promote international trade",
+        "Limit global warming to well below 2°C",
+        "Establish a world government",
+        "Eliminate all taxes"
+      ],
+      "resposta_correta": "Limit global warming to well below 2°C",
+      "dica": "This international treaty focuses specifically on climate change mitigation."
+    },
+    {
+      "pergunta": "What does 'carbon footprint' measure?",
+      "alternativas": [
+        "Shoe size",
+        "Total greenhouse gas emissions",
+        "Air quality index",
+        "Water consumption"
+      ],
+      "resposta_correta": "Total greenhouse gas emissions",
+      "dica": "Think of it as the environmental 'mark' left by activities that produce CO₂."
+    },
+    {
+      "pergunta": "Which term describes energy from sources that are naturally replenished?",
+      "alternativas": [
+        "Fossil fuels",
+        "Renewable energy",
+        "Nuclear energy",
+        "Non-renewable energy"
+      ],
+      "resposta_correta": "Renewable energy",
+      "dica": "These energy sources can be used repeatedly because they are naturally restored."
+    },
+    {
+      "pergunta": "What is 'greenhouse effect'?",
+      "alternativas": [
+        "Process of growing plants indoors",
+        "Natural process that warms the Earth's surface",
+        "Method of building construction",
+        "Type of pollution"
+      ],
+      "resposta_correta": "Natural process that warms the Earth's surface",
+      "dica": "Like a greenhouse traps heat for plants, this effect keeps Earth warm enough for life."
+    },
+    {
+      "pergunta": "Which term refers to the variety of life in a particular habitat?",
+      "alternativas": [
+        "Bioeconomy",
+        "Biodiversity",
+        "Biotechnology",
+        "Biomass"
+      ],
+      "resposta_correta": "Biodiversity",
+      "dica": "'Bio-' means life and 'diversity' means variety - so variety of life forms."
+    },
+    {
+      "pergunta": "What does 'circular economy' mean?",
+      "alternativas": [
+        "Economy based on continuous consumption",
+        "Economic system aimed at eliminating waste",
+        "Economy without recycling",
+        "Linear production model"
+      ],
+      "resposta_correta": "Economic system aimed at eliminating waste",
+      "dica": "In a circle, there's no end - materials keep circulating and being reused."
+    },
+    {
+      "pergunta": "Which term describes the practice of using resources responsibly?",
+      "alternativas": [
+        "Stewardship",
+        "Exploitation",
+        "Consumption",
+        "Depletion"
+      ],
+      "resposta_correta": "Stewardship",
+      "dica": "A steward manages resources carefully for others, like managing Earth's resources for future generations."
+    },
+    {
+      "pergunta": "What is 'climate change'?",
+      "alternativas": [
+        "Daily weather variations",
+        "Long-term changes in global weather patterns",
+        "Seasonal temperature changes",
+        "Local atmospheric conditions"
+      ],
+      "resposta_correta": "Long-term changes in global weather patterns",
+      "dica": "Different from daily weather - this refers to persistent changes over decades."
+    },
+    {
+      "pergunta": "Which term refers to the development that meets present needs without compromising future generations?",
+      "alternativas": [
+        "Economic development",
+        "Sustainable development",
+        "Rapid development",
+        "Industrial development"
+      ],
+      "resposta_correta": "Sustainable development",
+      "dica": "The key is balancing current progress with future possibilities."
+    },
+    {
+      "pergunta": "What does 'zero waste' mean?",
+      "alternativas": [
+        "No garbage collection",
+        "Philosophy that encourages waste prevention",
+        "Complete absence of consumption",
+        "Illegal dumping"
+      ],
+      "resposta_correta": "Philosophy that encourages waste prevention",
+      "dica": "The goal is to redesign systems so that all products can be reused or composted."
+    },
+    {
+      "pergunta": "Which term describes the process of restoring degraded ecosystems?",
+      "alternativas": [
+        "Deforestation",
+        "Ecological restoration",
+        "Urbanization",
+        "Industrialization"
+      ],
+      "resposta_correta": "Ecological restoration",
+      "dica": "This involves actively helping damaged natural areas recover their original functions."
+    },
+    {
+      "pergunta": "What is 'carbon neutrality'?",
+      "alternativas": [
+        "Having no carbon in atmosphere",
+        "Net-zero carbon dioxide emissions",
+        "Using only carbon-based fuels",
+        "Eliminating all carbon compounds"
+      ],
+      "resposta_correta": "Net-zero carbon dioxide emissions",
+      "dica": "Balance between carbon emitted and carbon removed from the atmosphere."
+    },
+    {
+      "pergunta": "Which term refers to the practice of using less energy?",
+      "alternativas": [
+        "Energy efficiency",
+        "Energy consumption",
+        "Energy production",
+        "Energy waste"
+      ],
+      "resposta_correta": "Energy efficiency",
+      "dica": "Doing the same work while using less energy through better technology or practices."
+    },
+     {
+      "pergunta": "What does the acronym 'SDG' stand for in the context of global development?",
+      "alternativas": [
+        "Sustainable Development Goals",
+        "Social Development Grants",
+        "Standard Data Gathering",
+        "Strategic Defense Grid"
+      ],
+      "resposta_correta": "Sustainable Development Goals",
+      "dica": "These are a set of 17 goals adopted by the United Nations to address global challenges."
+    }
+  ],
+  "biologia": [
+    {
+      "pergunta": "Qual ciclo biogeoquímico é fundamental para a produção de energia nos ecossistemas?",
+      "alternativas": [
+        "Ciclo do carbono",
+        "Ciclo do nitrogênio",
+        "Ciclo da água",
+        "Ciclo do fósforo"
+      ],
+      "resposta_correta": "Ciclo do carbono",
+      "dica": "Pense na fotossíntese e respiração - processos que movem o carbono e são base da energia nos ecossistemas."
+    },
+    {
+      "pergunta": "Como a biotecnologia contribui para a sustentabilidade?",
+      "alternativas": [
+        "Aumentando o uso de agrotóxicos",
+        "Desenvolvendo organismos que demandam mais recursos",
+        "Criando culturas resistentes a pragas e secas",
+        "Reduzindo a biodiversidade"
+      ],
+      "resposta_correta": "Criando culturas resistentes a pragas e secas",
+      "dica": "A biotecnologia pode desenvolver plantas que precisam de menos recursos naturais para crescer."
+    },
+    {
+      "pergunta": "O que é biodiversidade?",
+      "alternativas": [
+        "Variedade de espécies em um ecossistema",
+        "Apenas o número de animais",
+        "Quantidade de plantas medicinais",
+        "Disponibilidade de recursos minerais"
+      ],
+      "resposta_correta": "Variedade de espécies em um ecossistema",
+      "dica": "Inclui todas as formas de vida - plantas, animais, microorganismos - e suas interações."
+    },
+    {
+      "pergunta": "Qual processo biológico é essencial para a produção de biocombustíveis?",
+      "alternativas": [
+        "Fotossíntese",
+        "Respiração celular",
+        "Digestão animal",
+        "Transpiração"
+      ],
+      "resposta_correta": "Fotossíntese",
+      "dica": "As plantas capturam energia solar e convertem em matéria orgânica, que pode ser transformada em combustível."
+    },
+    {
+      "pergunta": "O que são serviços ecossistêmicos?",
+      "alternativas": [
+        "Benefícios que os seres humanos obtêm dos ecossistemas",
+        "Serviços de limpeza ambiental",
+        "Empresas que trabalham com ecologia",
+        "Organizações não governamentais"
+      ],
+      "resposta_correta": "Benefícios que os seres humanos obtêm dos ecossistemas",
+      "dica": "São 'serviços gratuitos' da natureza como purificação da água, polinação e regulação do clima."
+    },
+    {
+      "pergunta": "Como a engenharia genética pode ajudar na conservação de espécies?",
+      "alternativas": [
+        "Criando espécies completamente novas",
+        "Aumentando a diversidade genética de populações ameaçadas",
+        "Eliminando predadores naturais",
+        "Reduzindo o tamanho dos habitats"
+      ],
+      "resposta_correta": "Aumentando a diversidade genética de populações ameaçadas",
+      "dica": "Populações pequenas perdem variabilidade genética - a engenharia genética pode ajudar a restaurá-la."
+    },
+    {
+      "pergunta": "Qual é a principal causa da perda de biodiversidade atualmente?",
+      "alternativas": [
+        "Mudanças climáticas naturais",
+        "Ação humana e destruição de habitats",
+        "Competição entre espécies",
+        "Ciclos evolutivos normais"
+      ],
+      "resposta_correta": "Ação humana e destruição de habitats",
+      "dica": "Atividades como desmatamento, urbanização e poluição são as maiores ameaças atuais à biodiversidade."
+    },
+    {
+      "pergunta": "O que são corredores ecológicos?",
+      "alternativas": [
+        "Faixas de habitat que conectam áreas protegidas",
+        "Estradas para animais",
+        "Cercas para delimitar reservas",
+        "Túneis subterrâneos"
+      ],
+      "resposta_correta": "Faixas de habitat que conectam áreas protegidas",
+      "dica": "Como 'pontes verdes' que permitem que animais se movam entre áreas fragmentadas."
+    },
+    {
+      "pergunta": "Qual a importância dos decompositores nos ecossistemas?",
+      "alternativas": [
+        "Reciclam nutrientes para serem reutilizados",
+        "Apenas causam doenças",
+        "Consomem os produtores primários",
+        "Competem com os herbívoros"
+      ],
+      "resposta_correta": "Reciclam nutrientes para serem reutilizados",
+      "dica": "Sem decompositores, os nutrientes ficariam 'presos' em organismos mortos e o ciclo seria interrompido."
+    },
+    {
+      "pergunta": "O que é desenvolvimento sustentável na perspectiva biológica?",
+      "alternativas": [
+        "Uso dos recursos naturais dentro da capacidade de regeneração dos ecossistemas",
+        "Exploração máxima dos recursos disponíveis",
+        "Preservação total sem uso humano",
+        "Substituição completa da natureza por tecnologia"
+      ],
+      "resposta_correta": "Uso dos recursos naturais dentro da capacidade de regeneração dos ecossistemas",
+      "dica": "Usar a natureza sem esgotá-la, respeitando seus limites de recuperação."
+    },
+    {
+      "pergunta": "Como a agroecologia contribui para a sustentabilidade?",
+      "alternativas": [
+        "Aumentando o uso de insumos químicos",
+        "Integrando conhecimentos tradicionais e científicos",
+        "Monoculturas em grande escala",
+        "Dependência exclusiva de transgênicos"
+      ],
+      "resposta_correta": "Integrando conhecimentos tradicionais e científicos",
+      "dica": "Combina saberes ancestrais com ciência moderna para criar sistemas agrícolas mais harmoniosos com a natureza."
+    },
+    {
+      "pergunta": "O que são espécies bioindicadoras?",
+      "alternativas": [
+        "Espécies que indicam a qualidade ambiental",
+        "Espécies que causam doenças",
+        "Espécies domesticadas",
+        "Espécies recém-descobertas"
+      ],
+      "resposta_correta": "Espécies que indicam a qualidade ambiental",
+      "dica": "Como 'termômetros' da natureza - sua presença ou ausência revela o estado de conservação do ambiente."
+    },
+    {
+      "pergunta": "Qual a relação entre desmatamento e ciclo da água?",
+      "alternativas": [
+        "Desmatamento não afeta o ciclo da água",
+        "Reduz a evapotranspiração e altera regimes de chuva",
+        "Aumenta a infiltração de água no solo",
+        "Melhora a qualidade da água"
+      ],
+      "resposta_correta": "Reduz a evapotranspiração e altera regimes de chuva",
+      "dica": "As plantas 'bombeiam' água para a atmosfera - sem elas, menos umidade e menos chuvas."
+    },
+    {
+      "pergunta": "O que é resiliência ecológica?",
+      "alternativas": [
+        "Capacidade de um ecossistema resistir a perturbações",
+        "Velocidade de crescimento populacional",
+        "Tamanho máximo de uma população",
+        "Número de espécies em uma área"
+      ],
+      "resposta_correta": "Capacidade de um ecossistema resistir a perturbações",
+      "dica": "Como a 'força' do ecossistema para se recuperar após eventos como incêndios ou secas."
+    },
+    {
+      "pergunta": "Como a biologia sintética pode ajudar na sustentabilidade?",
+      "alternativas": [
+        "Criando organismos para produzir biocombustíveis",
+        "Aumentando a poluição genética",
+        "Reduzindo a diversidade de cultivos",
+        "Substituindo todos os processos naturais"
+      ],
+      "resposta_correta": "Criando organismos para produzir biocombustíveis",
+      "dica": "Projetar microrganismos que produzam combustíveis de forma mais eficiente e limpa."
+    },
+    {
+        "pergunta": "A eutrofização de um corpo d'água, causada pelo excesso de nutrientes (como nitrogênio e fósforo), leva principalmente a:",
+        "alternativas": [
+          "Aumento da transparência da água",
+          "Diminuição drástica do oxigênio dissolvido",
+          "Redução do crescimento de algas",
+          "Melhora na qualidade da água para consumo humano"
+        ],
+        "resposta_correta": "Diminuição drástica do oxigênio dissolvido",
+        "dica": "O excesso de algas consome oxigênio ao se decompor, prejudicando a vida aquática."
+      }
+  ],
+  "fisica": [
+    {
+      "pergunta": "Qual é a principal vantagem das energias renováveis em relação às fontes fósseis?",
+      "alternativas": [
+        "São mais densas energeticamente",
+        "São inesgotáveis em escala humana",
+        "Têm custo sempre menor",
+        "Não requerem infraestrutura"
+      ],
+      "resposta_correta": "São inesgotáveis em escala humana",
+      "dica": "Pense no sol que brilha todos os dias e no vento que sempre sopra - ao contrário do petróleo que um dia acaba."
+    },
+    {
+      "pergunta": "Como se calcula a eficiência energética de um sistema?",
+      "alternativas": [
+        "Energia útil / Energia total × 100%",
+        "Energia total / Energia útil × 100%",
+        "Energia perdida / Energia total × 100%",
+        "Energia útil × Energia total"
+      ],
+      "resposta_correta": "Energia útil / Energia total × 100%",
+      "dica": "É a porcentagem da energia total que é realmente aproveitada para o trabalho desejado."
+    },
+    {
+      "pergunta": "Qual princípio físico é fundamental para o funcionamento de painéis solares?",
+      "alternativas": [
+        "Efeito Joule",
+        "Efeito fotovoltaico",
+        "Lei de Ohm",
+        "Princípio de Pascal"
+      ],
+      "resposta_correta": "Efeito fotovoltaico",
+      "dica": "É a conversão direta de luz solar em energia elétrica que ocorre nos painéis solares."
+    },
+    {
+      "pergunta": "O que diferencia a energia eólica de outras fontes renováveis?",
+      "alternativas": [
+        "Utiliza o movimento do ar para gerar eletricidade",
+        "Depende da queima de biomassa",
+        "Requer água em grande quantidade",
+        "É a mais cara entre todas"
+      ],
+      "resposta_correta": "Utiliza o movimento do ar para gerar eletricidade",
+      "dica": "A energia cinética do vento move as pás dos aerogeradores, que acionam turbinas geradoras."
+    },
+    {
+      "pergunta": "Qual conceito físico explica por que materiais com boa isolabilidade térmica economizam energia?",
+      "alternativas": [
+        "Condutividade térmica",
+        "Capacidade calorífica",
+        "Dilatação térmica",
+        "Calor latente"
+      ],
+      "resposta_correta": "Condutividade térmica",
+      "dica": "Materiais com baixa condutividade térmica dificultam a passagem de calor, mantendo ambientes quentes ou frios por mais tempo."
+    },
+    {
+      "pergunta": "Na produção de energia hidrelétrica, qual transformação energética ocorre?",
+      "alternativas": [
+        "Potencial gravitacional → Cinética → Elétrica",
+        "Química → Térmica → Elétrica",
+        "Nuclear → Térmica → Mecânica",
+        "Solar → Térmica → Elétrica"
+      ],
+      "resposta_correta": "Potencial gravitacional → Cinética → Elétrica",
+      "dica": "A água armazenada em altura tem energia potencial, que vira cinética ao cair e move turbinas que geram eletricidade."
+    },
+    {
+      "pergunta": "O que significa 'cogeração' de energia?",
+      "alternativas": [
+        "Produção simultânea de eletricidade e calor útil",
+        "Geração de energia por múltiplas fontes",
+        "Consumo colaborativo de energia",
+        "Armazenamento de energia em baterias"
+      ],
+      "resposta_correta": "Produção simultânea de eletricidade e calor útil",
+      "dica": "Aproveita o calor que normalmente seria desperdiçado na geração de eletricidade, aumentando a eficiência geral."
+    },
+    {
+      "pergunta": "Qual parâmetro físico é crucial para avaliar a viabilidade de usinas eólicas?",
+      "alternativas": [
+        "Velocidade do vento",
+        "Umidade relativa do ar",
+        "Pressão atmosférica",
+        "Temperatura ambiente"
+      ],
+      "resposta_correta": "Velocidade do vento",
+      "dica": "A energia do vento é proporcional ao cubo da velocidade - pequenos aumentos na velocidade geram grandes aumentos na energia."
+    },
+    {
+      "pergunta": "Como o conceito de trabalho se relaciona com a sustentabilidade energética?",
+      "alternativas": [
+        "Quanto mais trabalho útil com menos energia, mais sustentável",
+        "Trabalho e sustentabilidade são conceitos independentes",
+        "Quanto mais energia consumida, mais trabalho realizado",
+        "Sustentabilidade requer máximo consumo energético"
+      ],
+      "resposta_correta": "Quanto mais trabalho útil com menos energia, mais sustentável",
+      "dica": "Sistemas sustentáveis maximizam o trabalho útil obtido de cada unidade de energia consumida."
+    },
+    {
+      "pergunta": "Qual destas é uma desvantagem da energia solar fotovoltaica?",
+      "alternativas": [
+        "Intermitência (não funciona à noite)",
+        "Emite gases poluentes durante operação",
+        "Requer combustível contínuo",
+        "Produz resíduos radioativos"
+      ],
+      "resposta_correta": "Intermitência (não funciona à noite)",
+      "dica": "A geração depende da luz solar direta, sendo necessários sistemas de armazenamento para uso noturno."
+    },
+    {
+      "pergunta": "O que é 'energia de biomassa'?",
+      "alternativas": [
+        "Energia obtida da matéria orgânica",
+        "Energia de reações nucleares",
+        "Energia de combustíveis fósseis",
+        "Energia de fontes geotérmicas"
+      ],
+      "resposta_correta": "Energia obtida da matéria orgânica",
+      "dica": "Inclui madeira, resíduos agrícolas e até lixo orgânico que podem ser queimados ou transformados em biocombustíveis."
+    },
+    {
+      "pergunta": "Qual princípio da termodinâmica limita a eficiência máxima das máquinas térmicas?",
+      "alternativas": [
+        "Segunda lei da termodinâmica",
+        "Primeira lei da termodinâmica",
+        "Lei zero da termodinâmica",
+        "Terceira lei da termodinâmica"
+      ],
+      "resposta_correta": "Segunda lei da termodinâmica",
+      "dica": "Esta lei estabelece que nenhuma máquina pode converter todo o calor recebido em trabalho útil - sempre há perdas."
+    },
+    {
+      "pergunta": "Por que a eficiência energética é importante para a sustentabilidade?",
+      "alternativas": [
+        "Reduz o consumo de recursos naturais",
+        "Aumenta o custo dos produtos",
+        "Diminui a qualidade dos serviços",
+        "Não tem relação com sustentabilidade"
+      ],
+      "resposta_correta": "Reduz o consumo de recursos naturais",
+      "dica": "Fazer mais com menos energia significa menos extração de recursos e menos impacto ambiental."
+    },
+    {
+      "pergunta": "Qual unidade física mede o consumo de energia elétrica?",
+      "alternativas": [
+        "Quilowatt-hora (kWh)",
+        "Joule por segundo",
+        "Volt-ampère",
+        "Ohm-metro"
+      ],
+      "resposta_correta": "Quilowatt-hora (kWh)",
+      "dica": "É a energia consumida por um aparelho de 1000 watts funcionando por uma hora - a unidade das contas de luz."
+    },
+    {
+      "pergunta": "Como a física contribui para o desenvolvimento de materiais sustentáveis?",
+      "alternativas": [
+        "Estudando propriedades que permitem maior durabilidade e eficiência",
+        "Apenas analisando custos financeiros",
+        "Ignorando aspectos ambientais",
+        "Focando exclusivamente em aspectos estéticos"
+      ],
+      "resposta_correta": "Estudando propriedades que permitem maior durabilidade e eficiência",
+      "dica": "A física ajuda a entender e melhorar propriedades como resistência, condutividade térmica e eficiência energética dos materiais."
+    },
+     {
+      "pergunta": "Qual forma de transferência de calor é predominante no aquecimento da Terra pelo Sol?",
+      "alternativas": [
+        "Condução",
+        "Convecção",
+        "Irradiação",
+        "Evaporação"
+      ],
+      "resposta_correta": "Irradiação",
+      "dica": "Pense em como a energia viaja através do vácuo do espaço para chegar até nós."
+    }
+  ],
+  "historia": [
+    {
+      "pergunta": "Qual período histórico marcou o início dos grandes impactos ambientais causados pela humanidade?",
+      "alternativas": [
+        "Revolução Industrial",
+        "Idade Média",
+        "Período Neolítico",
+        "Grécia Antiga"
+      ],
+      "resposta_correta": "Revolução Industrial",
+      "dica": "Foi quando o uso intensivo de carvão mineral e a produção em larga escala começaram a causar impactos ambientais significativos."
+    },
+    {
+      "pergunta": "O que caracterizou a transição da economia agrícola para a industrial?",
+      "alternativas": [
+        "Mecanização e uso intensivo de recursos",
+        "Retorno às práticas artesanais",
+        "Diminuição do consumo energético",
+        "Eliminação do comércio internacional"
+      ],
+      "resposta_correta": "Mecanização e uso intensivo de recursos",
+      "dica": "Máquinas movidas a carvão substituíram o trabalho manual, aumentando drasticamente a produção e o consumo de recursos."
+    },
+    {
+      "pergunta": "Qual foi o primeiro acordo internacional significativo sobre meio ambiente?",
+      "alternativas": [
+        "Protocolo de Kyoto (1997)",
+        "Conferência de Estocolmo (1972)",
+        "Acordo de Paris (2015)",
+        "Relatório Brundtland (1987)"
+      ],
+      "resposta_correta": "Conferência de Estocolmo (1972)",
+      "dica": "Foi a primeira grande reunião da ONU dedicada exclusivamente às questões ambientais, marcando o início da diplomacia ambiental global."
+    },
+    {
+      "pergunta": "Como a Revolução Verde impactou o meio ambiente?",
+      "alternativas": [
+        "Aumentou a produtividade mas causou problemas ambientais",
+        "Reduziu completamente a fome mundial",
+        "Eliminou o uso de agrotóxicos",
+        "Promoveu apenas agricultura orgânica"
+      ],
+      "resposta_correta": "Aumentou a produtividade mas causou problemas ambientais",
+      "dica": "Embora tenha aumentado a produção de alimentos, trouxe consigo o uso intensivo de agrotóxicos e a degradação do solo."
+    },
+    {
+      "pergunta": "Qual evento histórico despertou a consciência ambiental global sobre chuva ácida?",
+      "alternativas": [
+        "A Grande Fumaça de Londres (1952)",
+        "Primeira Guerra Mundial",
+        "Revolução Francesa",
+        "Descobrimento da América"
+      ],
+      "resposta_correta": "A Grande Fumaça de Londres (1952)",
+      "dica": "Este evento de poluição extrema causou milhares de mortes e alertou para os perigos da poluição industrial descontrolada."
+    },
+    {
+      "pergunta": "O que propunha o Relatório 'Nosso Futuro Comum' de 1987?",
+      "alternativas": [
+        "O conceito de desenvolvimento sustentável",
+        "A exploração máxima dos recursos",
+        "O fim do crescimento econômico",
+        "A proibição de todas as indústrias"
+      ],
+      "resposta_correta": "O conceito de desenvolvimento sustentável",
+      "dica": "Este relatório da ONU popularizou a definição de desenvolvimento que 'satisfaz as necessidades presentes sem comprometer as gerações futuras'."
+    },
+    {
+      "pergunta": "Qual crise ambiental marcou a década de 1970?",
+      "alternativas": [
+        "Primeira crise do petróleo",
+        "Acidente nuclear de Chernobyl",
+        "Vazamento da BP no Golfo do México",
+        "Tsunami no Oceano Índico"
+      ],
+      "resposta_correta": "Primeira crise do petróleo",
+      "dica": "Mostrou a vulnerabilidade da economia mundial à dependência de recursos naturais não-renováveis."
+    },
+    {
+      "pergunta": "Como as civilizações antigas lidavam com os recursos naturais?",
+      "alternativas": [
+        "Muitas desenvolveram práticas sustentáveis por necessidade",
+        "Exploravam sem qualquer preocupação",
+        "Tinham tecnologia para reparar todos os danos",
+        "Ignoravam completamente os recursos naturais"
+      ],
+      "resposta_correta": "Muitas desenvolveram práticas sustentáveis por necessidade",
+      "dica": "Civilizações como os romanos tinham sistemas de aquedutos e os maias praticavam agricultura de rotação para preservar o solo."
+    },
+    {
+      "pergunta": "Qual o significado histórico do Protocolo de Montreal?",
+      "alternativas": [
+        "Acordo bem-sucedido para proteger a camada de ozônio",
+        "Primeiro tratado sobre mudanças climáticas",
+        "Acordo sobre comércio internacional",
+        "Tratado sobre armas nucleares"
+      ],
+      "resposta_correta": "Acordo bem-sucedido para proteger a camada de ozônio",
+      "dica": "É considerado um dos acordos ambientais mais bem-sucedidos, mostrando que a cooperação internacional pode resolver problemas ambientais globais."
+    },
+    {
+      "pergunta": "O que desencadeou o movimento ambientalista moderno na década de 1960?",
+      "alternativas": [
+        "Publicação de 'Primavera Silenciosa' de Rachel Carson",
+        "Revolução Industrial",
+        "Segunda Guerra Mundial",
+        "Crise econômica de 1929"
+      ],
+      "resposta_correta": "Publicação de 'Primavera Silenciosa' de Rachel Carson",
+      "dica": "Este livro denunciou os efeitos dos pesticidas no meio ambiente e é considerado um marco do ambientalismo moderno."
+    },
+    {
+      "pergunta": "Como a colonização das Américas impactou o meio ambiente?",
+      "alternativas": [
+        "Introduziu espécies exóticas e alterou ecossistemas",
+        "Preservou completamente a natureza original",
+        "Reduziu a biodiversidade intencionalmente",
+        "Não causou impactos significativos"
+      ],
+      "resposta_correta": "Introduziu espécies exóticas e alterou ecossistemas",
+      "dica": "A chegada de plantas, animais e doenças europeias transformou radicalmente os ecossistemas americanos."
+    },
+    {
+      "pergunta": "Qual a importância da Conferência das Nações Unidas sobre Meio Ambiente (Rio-92)?",
+      "alternativas": [
+        "Estabeleceu princípios importantes como o do poluidor-pagador",
+        "Foi a primeira reunião sobre meio ambiente",
+        "Aboliu o uso de combustíveis fósseis",
+        "Criou um governo ambiental mundial"
+      ],
+      "resposta_correta": "Estabeleceu princípios importantes como o do poluidor-pagador",
+      "dica": "Esta conferência consolidou conceitos fundamentais do direito ambiental internacional e criou a Agenda 21."
+    },
+    {
+      "pergunta": "Como a mineração histórica afetou o desenvolvimento das sociedades?",
+      "alternativas": [
+        "Impulsionou economias mas causou danos ambientais duradouros",
+        "Sempre foi realizada de forma sustentável",
+        "Nunca causou impactos significativos",
+        "Era a principal atividade econômica de todas as civilizações"
+      ],
+      "resposta_correta": "Impulsionou economias mas causou danos ambientais duradouros",
+      "dica": "Desde o ciclo do ouro no Brasil até as minas de carvão na Revolução Industrial, a mineração sempre trouxe desenvolvimento econômico com custos ambientais."
+    },
+    {
+      "pergunta": "O que aprendemos com o colapso de civilizações antigas em relação ao meio ambiente?",
+      "alternativas": [
+        "O esgotamento de recursos pode levar ao declínio civilizacional",
+        "O meio ambiente não influencia no desenvolvimento",
+        "Todas as civilizações colapsaram por guerras apenas",
+        "Recursos naturais são infinitos"
+      ],
+      "resposta_correta": "O esgotamento de recursos pode levar ao declínio civilizacional",
+      "dica": "Civilizações como a da Ilha de Páscoa e os maias mostraram que o manejo inadequado dos recursos naturais pode levar ao colapso."
+    },
+    {
+      "pergunta": "Qual a evolução histórica das políticas de preservação ambiental no Brasil?",
+      "alternativas": [
+        "Do Código Florestal de 1934 às políticas atuais de bioeconomia",
+        "Nunca houve políticas ambientais no país",
+        "Começou apenas no século XXI",
+        "Foi sempre baseada em modelos europeus"
+      ],
+      "resposta_correta": "Do Código Florestal de 1934 às políticas atuais de bioeconomia",
+      "dica": "O Brasil tem uma trajetória longa de legislação ambiental, evoluindo da simples proteção florestal para conceitos complexos como bioeconomia e serviços ambientais."
+    },
+     {
+      "pergunta": "O que foi a 'Crise do Lixo' que atingiu grandes cidades no século XX?",
+      "alternativas": [
+        "Uma falta de produtos devido à reciclagem excessiva",
+        "A dificuldade em gerenciar o volume crescente de resíduos sólidos urbanos",
+        "Um período onde o lixo era considerado valioso",
+        "Uma doença transmitida pelo lixo"
+      ],
+      "resposta_correta": "A dificuldade em gerenciar o volume crescente de resíduos sólidos urbanos",
+      "dica": "Com o aumento do consumo e da população, os aterros sanitários começaram a lotar rapidamente."
+    }
+  ],
+  "geografia": [
+    {
+      "pergunta": "Como a distribuição desigual de recursos naturais afeta as relações internacionais?",
+      "alternativas": [
+        "Cria dependência econômica entre países",
+        "Uniformiza o desenvolvimento mundial",
+        "Elimina conflitos entre nações",
+        "Garante autonomia completa a todos"
+      ],
+      "resposta_correta": "Cria dependência econômica entre países",
+      "dica": "Países com muitos recursos naturais tornam-se exportadores, enquanto outros dependem dessas importações - criando relações de interdependência."
+    },
+    {
+      "pergunta": "Qual fator geográfico explica a concentração de biodiversidade nos trópicos?",
+      "alternativas": [
+        "Maior incidência solar e estabilidade climática",
+        "Solo mais rico em nutrientes",
+        "Menor pressão antrópica",
+        "Altitude predominante"
+      ],
+      "resposta_correta": "Maior incidência solar e estabilidade climática",
+      "dica": "O clima quente e úmido durante todo o ano nas regiões tropicais permite que mais espécies sobrevivam e se diversifiquem."
+    },
+    {
+      "pergunta": "O que são 'passivos ambientais' em geografia?",
+      "alternativas": [
+        "Danos ambientais herdados de atividades econômicas passadas",
+        "Recursos naturais não explorados",
+        "Áreas totalmente preservadas",
+        "Tecnologias ambientais futuras"
+      ],
+      "resposta_correta": "Danos ambientais herdados de atividades econômicas passadas",
+      "dica": "São como 'dívidas ambientais' que uma geração deixa para as futuras, como áreas contaminadas ou degradadas."
+    },
+    {
+      "pergunta": "Como o desmatamento afeta o regime de chuvas regional?",
+      "alternativas": [
+        "Reduz a evapotranspiração e altera os ciclos hidrológicos",
+        "Aumenta uniformemente as precipitações",
+        "Não causa impactos significativos",
+        "Melhora a distribuição das chuvas"
+      ],
+      "resposta_correta": "Reduz a evapotranspiração e altera os ciclos hidrológicos",
+      "dica": "As árvores funcionam como 'bombas d'água' naturais - sem elas, menos umidade vai para a atmosfera e menos chuvas retornam."
+    },
+    {
+      "pergunta": "Qual conceito geográfico descreve a pegada ecológica de uma população?",
+      "alternativas": [
+        "Área necessária para sustentar seu estilo de vida",
+        "Quantidade de lixo produzido",
+        "Densidade populacional",
+        "Taxa de crescimento vegetativo"
+      ],
+      "resposta_correta": "Área necessária para sustentar seu estilo de vida",
+      "dica": "Imagine quantos 'planetas Terra' seriam necessários se todas as pessoas vivessem como uma determinada população."
+    },
+    {
+      "pergunta": "O que explica a formação dos desertos verdes?",
+      "alternativas": [
+        "Monoculturas extensivas que reduzem a biodiversidade",
+        "Processos naturais de desertificação",
+        "Reflorestamento com espécies nativas",
+        "Agricultura familiar diversificada"
+      ],
+      "resposta_correta": "Monoculturas extensivas que reduzem a biodiversidade",
+      "dica": "São áreas verdes apenas na aparência - grandes plantações de uma única espécie que não sustentam a vida silvestre diversificada."
+    },
+    {
+      "pergunta": "Como a urbanização acelerada impacta o meio ambiente?",
+      "alternativas": [
+        "Aumenta a impermeabilização do solo e ilhas de calor",
+        "Melhora a qualidade do ar nas cidades",
+        "Reduz o consumo de recursos naturais",
+        "Preserva áreas verdes automaticamente"
+      ],
+      "resposta_correta": "Aumenta a impermeabilização do solo e ilhas de calor",
+      "dica": "O concreto e asfalto das cidades absorvem mais calor e impedem a infiltração da água, criando microclimas mais quentes."
+    },
+    {
+      "pergunta": "Qual a relação entre mudanças climáticas e segurança alimentar?",
+      "alternativas": [
+        "Alterações climáticas afetam a produção agrícola mundial",
+        "Não há relação comprovada entre os fenômenos",
+        "O clima não influencia a agricultura",
+        "A segurança alimentar depende apenas de fatores econômicos"
+      ],
+      "resposta_correta": "Alterações climáticas afetam a produção agrícola mundial",
+      "dica": "Secas, inundações e mudanças nos padrões de chuva podem reduzir colheitas e ameaçar o abastecimento de alimentos."
+    },
+    {
+      "pergunta": "O que são zonas de sacrifício ambiental?",
+      "alternativas": [
+        "Áreas degradadas para beneficiar o desenvolvimento de outras regiões",
+        "Unidades de conservação integral",
+        "Territórios sem recursos naturais",
+        "Parques nacionais protegidos"
+      ],
+      "resposta_correta": "Áreas degradadas para beneficiar o desenvolvimento de outras regiões",
+      "dica": "São regiões que 'pagam o preço' do progresso com sua degradação ambiental, geralmente comunidades mais pobres e vulneráveis."
+    },
+    {
+      "pergunta": "Como a globalização afeta a gestão dos recursos naturais?",
+      "alternativas": [
+        "Cria cadeias de suprimento que distanciam consumo e impactos",
+        "Reduz o comércio internacional de commodities",
+        "Localiza todos os processos produtivos",
+        "Elimina a extração de recursos"
+      ],
+      "resposta_correta": "Cria cadeias de suprimento que distanciam consumo e impactos",
+      "dica": "Consumidores de um país podem não ver os impactos ambientais causados pela produção em outros países."
+    },
+    {
+      "pergunta": "Qual o principal desafio geográfico da bioeconomia?",
+      "alternativas": [
+        "Conciliação entre produção e conservação dos ecossistemas",
+        "Falta de tecnologia adequada",
+        "Ausência de recursos naturais",
+        "Uniformidade climática mundial"
+      ],
+      "resposta_correta": "Conciliação entre produção e conservação dos ecossistemas",
+      "dica": "Encontrar o equilíbrio entre usar recursos biológicos para desenvolvimento econômico e manter os ecossistemas funcionando."
+    },
+    {
+      "pergunta": "O que explica a crise hídrica em várias regiões do mundo?",
+      "alternativas": [
+        "Combinação de fatores naturais e má gestão antrópica",
+        "Apenas variações climáticas naturais",
+        "Exclusivamente o crescimento populacional",
+        "Somente a poluição industrial"
+      ],
+      "resposta_correta": "Combinação de fatores naturais e má gestão antrópica",
+      "dica": "Além de fatores naturais como secas, o desperdício, a poluição e a má gestão agravam a escassez de água."
+    },
+    {
+      "pergunta": "Como a geografia contribui para o planejamento territorial sustentável?",
+      "alternativas": [
+        "Analisando a aptidão do território para diferentes usos",
+        "Definindo apenas aspectos econômicos",
+        "Ignorando características ambientais",
+        "Priorizando exclusivamente o urbanismo"
+      ],
+      "resposta_correta": "Analisando a aptidão do território para diferentes usos",
+      "dica": "A geografia ajuda a identificar onde cada atividade (agricultura, indústria, conservação) pode ser desenvolvida com menor impacto."
+    },
+    {
+      "pergunta": "O que são serviços ambientais na perspectiva geográfica?",
+      "alternativas": [
+        "Benefícios que a natureza fornece à sociedade",
+        "Empresas de consultoria ambiental",
+        "Políticas públicas de saneamento",
+        "Tecnologias de remedição"
+      ],
+      "resposta_correta": "Benefícios que a natureza fornece à sociedade",
+      "dica": "São 'serviços gratuitos' como polinização, purificação da água, regulação do clima e fertilização do solo."
+    },
+    {
+      "pergunta": "Qual a importância das áreas de preservação permanente (APPs) na geografia física?",
+      "alternativas": [
+        "Estabilizam solos e protegem recursos hídricos",
+        "Impedem qualquer atividade econômica",
+        "São relevantes apenas esteticamente",
+        "Não têm função ecológica comprovada"
+      ],
+      "resposta_correta": "Estabilizam solos e protegem recursos hídricos",
+      "dica": "Estas áreas funcionam como 'esponjas' naturais que absorvem água da chuva e previnem erosão e assoreamento."
+    },
+     {
+      "pergunta": "Qual bioma brasileiro é conhecido como a 'caixa d'água do Brasil' devido à nascente de importantes bacias hidrográficas?",
+      "alternativas": [
+        "Amazônia",
+        "Mata Atlântica",
+        "Cerrado",
+        "Caatinga"
+      ],
+      "resposta_correta": "Cerrado",
+      "dica": "Este bioma, localizado no planalto central, é crucial para a distribuição de água no país."
+    }
+  ],
+  "arte": [
+    {
+      "pergunta": "Como a arte pode contribuir para a conscientização ambiental?",
+      "alternativas": [
+        "Sensibilizando emocionalmente sobre questões ecológicas",
+        "Apresentando apenas dados estatísticos",
+        "Ignorando problemas sociais",
+        "Promovendo o consumo desenfreado"
+      ],
+      "resposta_correta": "Sensibilizando emocionalmente sobre questões ecológicas",
+      "dica": "A arte consegue tocar as pessoas no nível emocional, onde dados e estatísticas muitas vezes não alcançam."
+    },
+    {
+      "pergunta": "O que é 'land art' ou arte terrestre?",
+      "alternativas": [
+        "Intervenções artísticas que usam a paisagem natural como suporte",
+        "Pintura de paisagens em estúdio",
+        "Arte digital sobre natureza",
+        "Esculturas em galerias fechadas"
+      ],
+      "resposta_correta": "Intervenções artísticas que usam a paisagem natural como suporte",
+      "dica": "Artistas trabalham diretamente com elementos da natureza, criando obras que muitas vezes são efêmeras e se integram à paisagem."
+    },
+    {
+      "pergunta": "Qual o significado do uso de materiais reciclados na arte contemporânea?",
+      "alternativas": [
+        "Crítica ao consumismo e valorização do reaproveitamento",
+        "Apenas uma questão de custo reduzido",
+        "Falta de materiais tradicionais",
+        "Moda passageira sem significado"
+      ],
+      "resposta_correta": "Crítica ao consumismo e valorização do reaproveitamento",
+      "dica": "Transformar 'lixo' em arte questiona nossos hábitos de consumo e mostra que tudo pode ter novo valor e significado."
+    },
+    {
+      "pergunta": "Como a arte indígena brasileira se relaciona com a sustentabilidade?",
+      "alternativas": [
+        "Utiliza recursos naturais de forma tradicional e sustentável",
+        "Explora intensivamente os recursos",
+        "Não considera o meio ambiente",
+        "Usa apenas materiais industrializados"
+      ],
+      "resposta_correta": "Utiliza recursos naturais de forma tradicional e sustentável",
+      "dica": "As técnicas ancestrais indígenas geralmente envolvem colheita responsável e uso integral dos recursos, sem desperdício."
+    },
+    {
+      "pergunta": "O que caracteriza a 'arte ecológica' ou 'ecoarte'?",
+      "alternativas": [
+        "Práticas artísticas que dialogam diretamente com questões ambientais",
+        "Apenas pinturas de natureza",
+        "Arte feita exclusivamente ao ar livre",
+        "Uso obrigatório de cor verde"
+      ],
+      "resposta_correta": "Práticas artísticas que dialogam diretamente com questões ambientais",
+      "dica": "Vai além de representar a natureza - muitas vezes denuncia problemas ambientais ou propõe soluções criativas."
+    },
+    {
+      "pergunta": "Qual artista é conhecido por obras que criticam o consumismo?",
+      "alternativas": [
+        "Vik Muniz (com obras usando lixo reciclado)",
+        "Leonardo da Vinci",
+        "Vincent van Gogh",
+        "Michelangelo"
+      ],
+      "resposta_correta": "Vik Muniz (com obras usando lixo reciclado)",
+      "dica": "Seu trabalho 'Lixo Extraordinário' transformou materiais descartados em obras de arte, questionando nosso consumo."
+    },
+    {
+      "pergunta": "Como a fotografia pode denunciar problemas ambientais?",
+      "alternativas": [
+        "Documentando visualmente degradação e impactos",
+        "Apenas mostrando paisagens idealizadas",
+        "Ignorando conflitos socioambientais",
+        "Focando exclusivamente em aspectos estéticos"
+      ],
+      "resposta_correta": "Documentando visualmente degradação e impactos",
+      "dica": "Uma imagem forte de desmatamento ou poluição pode ter mais impacto que mil palavras, mobilizando a opinião pública."
+    },
+    {
+      "pergunta": "O que é 'artivismo' ambiental?",
+      "alternativas": [
+        "Combinação de arte e ativismo em causas ecológicas",
+        "Arte comercial sem mensagem política",
+        "Ativismo sem componente artístico",
+        "Arte abstrata sem tema definido"
+      ],
+      "resposta_correta": "Combinação de arte e ativismo em causas ecológicas",
+      "dica": "Artistas usam sua criatividade não apenas para expressar, mas para mobilizar pessoas e promover mudanças ambientais."
+    },
+    {
+      "pergunta": "Qual a importância dos grafites e murais urbanos com temas ambientais?",
+      "alternativas": [
+        "Levam a discussão para o espaço público de forma acessível",
+        "São considerados vandalismo sempre",
+        "Não comunicam efetivamente",
+        "São compreendidos apenas por especialistas"
+      ],
+      "resposta_correta": "Levam a discussão para o espaço público de forma acessível",
+      "dica": "Transformam paredes cinzas em mensagens visuais poderosas que qualquer pessoa pode ver e refletir no dia a dia."
+    },
+    {
+      "pergunta": "Como a arte performática pode abordar a sustentabilidade?",
+      "alternativas": [
+        "Através de ações simbólicas que provocam reflexão",
+        "Apenas com discursos técnicos",
+        "Ignorando o público espectador",
+        "Repetindo informações científicas literalmente"
+      ],
+      "resposta_correta": "Através de ações simbólicas que provocam reflexão",
+      "dica": "Performances podem criar experiências impactantes que fazem o público sentir, não apenas entender, os problemas ambientais."
+    },
+    {
+      "pergunta": "O que significa 'upcycling' na arte?",
+      "alternativas": [
+        "Transformar resíduos em obras de maior valor",
+        "Descarte adequado de materiais",
+        "Reciclagem industrial",
+        "Compostagem de orgânicos"
+      ],
+      "resposta_correta": "Transformar resíduos em obras de maior valor",
+      "dica": "Diferente da reciclagem comum, o upcycling cria produtos de qualidade superior aos materiais originais."
+    },
+    {
+      "pergunta": "Como a música pode promover a conscientização ambiental?",
+      "alternativas": [
+        "Através de letras que abordam questões ecológicas",
+        "Apenas com melodias agradáveis",
+        "Ignorando temas sociais",
+        "Promovendo apenas o entretenimento"
+      ],
+      "resposta_correta": "Através de letras que abordam questões ecológicas",
+      "dica": "Músicas com mensagens ambientais podem alcançar milhões de pessoas e se tornar hinos de movimentos ecológicos."
+    },
+    {
+      "pergunta": "Qual a relação entre artesanato tradicional e sustentabilidade?",
+      "alternativas": [
+        "Muitas técnicas usam recursos naturais de forma renovável",
+        "Sempre causa impacto ambiental negativo",
+        "Não tem relação com o meio ambiente",
+        "É incompatível com a modernidade"
+      ],
+      "resposta_correta": "Muitas técnicas usam recursos naturais de forma renovável",
+      "dica": "Técnicas tradicionais geralmente evoluíram para usar materiais locais de forma eficiente e com mínimo desperdício."
+    },
+    {
+      "pergunta": "O que é 'design sustentável'?",
+      "alternativas": [
+        "Projetos que consideram todo o ciclo de vida do produto",
+        "Design apenas com materiais caros",
+        "Estética sem funcionalidade",
+        "Produção em massa sem preocupações"
+      ],
+      "resposta_correta": "Projetos que consideram todo o ciclo de vida do produto",
+      "dica": "Pensa desde a extração da matéria-prima até o descarte final, minimizando impactos em todas as etapas."
+    },
+    {
+      "pergunta": "Como o cinema documental contribui para a educação ambiental?",
+      "alternativas": [
+        "Apresentando realidades ambientais de forma impactante",
+        "Mostrando apenas ficções irreais",
+        "Ocultando problemas reais",
+        "Sendo entretenimento puro"
+      ],
+      "resposta_correta": "Apresentando realidades ambientais de forma impactante",
+      "dica": "Documentários podem levar o espectador a lugares e situações que mostram claramente os desafios ambientais atuais."
+    },
+    {
+      "pergunta": "Qual movimento artístico do século XX frequentemente utilizava objetos descartados ou 'found objects' em suas criações?",
+      "alternativas": [
+        "Impressionismo",
+        "Dadaísmo",
+        "Renascimento",
+        "Barroco"
+      ],
+      "resposta_correta": "Dadaísmo",
+      "dica": "Este movimento questionava as convenções da arte e muitas vezes usava materiais não tradicionais."
+    }
+  ],
+  "educacao_fisica": [
+    {
+      "pergunta": "Como o ecoturismo se relaciona com a educação física?",
+      "alternativas": [
+        "Promove atividades físicas em contato com a natureza",
+        "Substitui completamente os esportes tradicionais",
+        "Não tem relação com a educação física",
+        "Impede a prática de exercícios"
+      ],
+      "resposta_correta": "Promove atividades físicas em contato com a natureza",
+      "dica": "Atividades como trilhas, rapel e canoagem combinam exercício físico com apreciação e conservação da natureza."
+    },
+    {
+      "pergunta": "Qual o principal desafio de sustentabilidade em megaeventos esportivos?",
+      "alternativas": [
+        "Gestão de resíduos e consumo de recursos",
+        "Número de atletas participantes",
+        "Transmissão televisiva",
+        "Preços dos ingressos"
+      ],
+      "resposta_correta": "Gestão de resíduos e consumo de recursos",
+      "dica": "Milhares de pessoas geram toneladas de lixo e consomem grandes quantidades de água e energia em poucos dias."
+    },
+    {
+      "pergunta": "Como a prática de esportes ao ar livre pode promover a conscientização ambiental?",
+      "alternativas": [
+        "Criando vínculo afetivo com os espaços naturais",
+        "Isolando as pessoas da natureza",
+        "Promovendo competição excessiva",
+        "Ignorando o entorno natural"
+      ],
+      "resposta_correta": "Criando vínculo afetivo com os espaços naturais",
+      "dica": "Quem se exercita regularmente na natureza desenvolve maior apreço por sua preservação."
+    },
+    {
+      "pergunta": "O que são 'esportes de aventura sustentáveis'?",
+      "alternativas": [
+        "Práticas que minimizam impactos nos ecossistemas",
+        "Esportes radicais sem regras",
+        "Atividades exclusivamente indoor",
+        "Competições com alto consumo energético"
+      ],
+      "resposta_correta": "Práticas que minimizam impactos nos ecossistemas",
+      "dica": "Inclui princípios como 'não deixar rastros' e respeitar a fauna e flora locais durante as atividades."
+    },
+    {
+      "pergunta": "Qual a relação entre qualidade de vida e ambiente sustentável na educação física?",
+      "alternativas": [
+        "Ambientes preservados favorecem a prática de atividades saudáveis",
+        "Não existe relação comprovada",
+        "O ambiente não influencia a saúde",
+        "Qualidade de vida depende apenas de exercícios"
+      ],
+      "resposta_correta": "Ambientes preservados favorecem a prática de atividades saudáveis",
+      "dica": "Ar puro, espaços verdes e água limpa são essenciais para atividades físicas seguras e prazerosas."
+    },
+    {
+      "pergunta": "Como as academias ao ar livre contribuem para a sustentabilidade?",
+      "alternativas": [
+        "Reduzem consumo energético e promovem integração social",
+        "Aumentam o consumo de eletricidade",
+        "Isolam as pessoas da comunidade",
+        "Não trazem benefícios ambientais"
+      ],
+      "resposta_correta": "Reduzem consumo energético e promovem integração social",
+      "dica": "Não precisam de eletricidade para equipamentos e tornam o exercício acessível a toda comunidade."
+    },
+    {
+      "pergunta": "Qual o impacto ambiental positivo do uso da bicicleta como meio de transporte?",
+      "alternativas": [
+        "Reduz emissões de poluentes e congestionamentos",
+        "Aumenta o consumo de combustível",
+        "Não traz benefícios ambientais",
+        "Piora a qualidade do ar"
+      ],
+      "resposta_correta": "Reduz emissões de poluentes e congestionamentos",
+      "dica": "Cada quilômetro pedalado em vez de dirigido evita a emissão de aproximadamente 200g de CO₂."
+    },
+    {
+      "pergunta": "O que é 'pegada ecológica' nas atividades esportivas?",
+      "alternativas": [
+        "Impacto ambiental gerado pela prática esportiva",
+        "Marca deixada pelo tênis no chão",
+        "Performance atlética individual",
+        "Número de atletas em uma competição"
+      ],
+      "resposta_correta": "Impacto ambiental gerado pela prática esportiva",
+      "dica": "Inclui desde a produção de equipamentos até o transporte para locais de prática e energia consumida."
+    },
+    {
+      "pergunta": "Como os clubes esportivos podem se tornar mais sustentáveis?",
+      "alternativas": [
+        "Implementando coleta seletiva e eficiência energética",
+        "Aumentando o consumo de água",
+        "Ignorando questões ambientais",
+        "Promovendo apenas esportes motorizados"
+      ],
+      "resposta_correta": "Implementando coleta seletiva e eficiência energética",
+      "dica": "Pequenas ações como lâmpadas LED, captação de água da chuva e compostagem fazem grande diferença."
+    },
+    {
+      "pergunta": "Qual a importância das áreas verdes para a prática de educação física?",
+      "alternativas": [
+        "Oferecem espaços adequados e melhoram a qualidade do ar",
+        "Não têm importância significativa",
+        "Atrapalham a prática esportiva",
+        "Aumentam os custos de manutenção"
+      ],
+      "resposta_correta": "Oferecem espaços adequados e melhoram a qualidade do ar",
+      "dica": "Parques e praças são 'academias naturais' gratuitas que ainda filtram poluentes e refrescam o clima urbano."
+    },
+    {
+      "pergunta": "Como a caminhada ecológica difere da caminhada comum?",
+      "alternativas": [
+        "Inclui educação ambiental durante o percurso",
+        "É mais rápida e competitiva",
+        "Ignora o ambiente natural",
+        "Usa apenas esteiras ergométricas"
+      ],
+      "resposta_correta": "Inclui educação ambiental durante o percurso",
+      "dica": "Além do exercício, os participantes aprendem sobre a flora, fauna e conservação do local visitado."
+    },
+    {
+      "pergunta": "O que são 'esportes verdes'?",
+      "alternativas": [
+        "Práticas que priorizam a sustentabilidade em sua organização",
+        "Esportes que usam uniformes verdes",
+        "Atividades exclusivamente na grama",
+        "Competições com prêmios em dinheiro"
+      ],
+      "resposta_correta": "Práticas que priorizam a sustentabilidade em sua organização",
+      "dica": "Eventos que compensam emissões de carbono, usam energia renovável e minimizam resíduos."
+    },
+    {
+      "pergunta": "Qual a relação entre alimentação saudável e sustentabilidade?",
+      "alternativas": [
+        "Dietas baseadas em alimentos locais e sazonais são mais sustentáveis",
+        "Não existe relação entre os conceitos",
+        "Alimentação saudável é sempre insustentável",
+        "Sustentabilidade requer consumo de importados"
+      ],
+      "resposta_correta": "Dietas baseadas em alimentos locais e sazonais são mais sustentáveis",
+      "dica": "Alimentos locais reduzem transporte (emissões) e sazonais exigem menos energia para cultivo."
+    },
+    {
+      "pergunta": "Como a natação em águas abertas pode promover a conservação aquática?",
+      "alternativas": [
+        "Criando consciência sobre a qualidade dos corpos d'água",
+        "Poluindo os rios e lagos",
+        "Ignorando os ecossistemas aquáticos",
+        "Promovendo apenas competição"
+      ],
+      "resposta_correta": "Criando consciência sobre a qualidade dos corpos d'água",
+      "dica": "Quem nada em rios e lagos se torna naturalmente preocupado com sua poluição e conservação."
+    },
+    {
+      "pergunta": "Qual o benefício do yoga ao ar livre para a sustentabilidade?",
+      "alternativas": [
+        "Promove conexão mente-corpo-ambiente sem consumo energético",
+        "Requer equipamentos complexos",
+        "Isola as pessoas da natureza",
+        "Consome muita energia elétrica"
+      ],
+      "resposta_correta": "Promove conexão mente-corpo-ambiente sem consumo energético",
+      "dica": "Praticar em contato com a natureza reforça a interdependência entre bem-estar pessoal e ambiental."
+    },
+    {
+      "pergunta": "A prática de 'Plogging' combina qual atividade física com a coleta de lixo?",
+      "alternativas": [
+        "Natação",
+        "Ciclismo",
+        "Corrida ou caminhada",
+        "Yoga"
+      ],
+      "resposta_correta": "Corrida ou caminhada",
+      "dica": "O nome vem da junção do verbo sueco 'plocka upp' (pegar) com 'jogging' (correr)."
+    }
+  ],
+  "filosofia": [
+    {
+      "pergunta": "O que é ética ambiental?",
+      "alternativas": [
+        "Reflexão sobre valores e responsabilidades em relação à natureza",
+        "Estudo exclusivo de leis ambientais",
+        "Análise econômica dos recursos naturais",
+        "Técnicas de preservação sem fundamento teórico"
+      ],
+      "resposta_correta": "Reflexão sobre valores e responsabilidades em relação à natureza",
+      "dica": "Pergunta-se: qual nosso dever moral em relação aos outros seres vivos e às gerações futuras?"
+    },
+    {
+      "pergunta": "Qual conceito filosófico defende que as gerações atuais têm deveres com as futuras?",
+      "alternativas": [
+        "Justiça intergeracional",
+        "Direito positivo",
+        "Utilitarismo imediatista",
+        "Niilismo ambiental"
+      ],
+      "resposta_correta": "Justiça intergeracional",
+      "dica": "Pense que herdamos a Terra de nossos antepassados e a emprestamos de nossos descendentes."
+    },
+    {
+      "pergunta": "O que propõe o antropocentrismo em relação ao meio ambiente?",
+      "alternativas": [
+        "O ser humano como centro e medida de valor",
+        "Igualdade de valor entre todos os seres",
+        "A natureza como valor supremo",
+        "Indiferença em relação ao ambiente"
+      ],
+      "resposta_correta": "O ser humano como centro e medida de valor",
+      "dica": "Esta visão coloca os interesses humanos acima de todos os outros, justificando a exploração ambiental."
+    },
+    {
+      "pergunta": "Qual filósofo é associado ao conceito de 'desenvolvimento sustentável'?",
+      "alternativas": [
+        "Hans Jonas e seu princípio responsabilidade",
+        "Platão e suas ideias",
+        "Nietzsche e o super-homem",
+        "Descartes e o cogito"
+      ],
+      "resposta_correta": "Hans Jonas e seu princípio responsabilidade",
+      "dica": "Ele propôs que devemos agir de modo que os efeitos de nossa ação sejam compatíveis com a permanência de vida autêntica na Terra."
+    },
+    {
+      "pergunta": "O que é 'ecologia profunda'?",
+      "alternativas": [
+        "Visão que reconhece valor intrínseco em todos os seres",
+        "Estudo técnico de ecossistemas",
+        "Política ambiental superficial",
+        "Economia dos recursos naturais"
+      ],
+      "resposta_correta": "Visão que reconhece valor intrínseco em todos os seres",
+      "dica": "Argumenta que árvores, rios e animais têm valor independente de sua utilidade para humanos."
+    },
+    {
+      "pergunta": "Qual a crítica filosófica ao conceito de progresso ilimitado?",
+      "alternativas": [
+        "Ignora os limites físicos do planeta",
+        "É economicamente inviável",
+        "Não gera lucro suficiente",
+        "Promove muito bem-estar"
+      ],
+      "resposta_correta": "Ignora os limites físicos do planeta",
+      "dica": "Crescer infinitamente num planeta finito é matematicamente impossível - esta é a contradição fundamental."
+    },
+    {
+      "pergunta": "O que significa 'bem comum' na filosofia ambiental?",
+      "alternativas": [
+        "Recursos e condições que beneficiam toda a comunidade",
+        "Propriedade privada absoluta",
+        "Interesses individuais sobrepostos",
+        "Exploração máxima dos recursos"
+      ],
+      "resposta_correta": "Recursos e condições que beneficiam toda a comunidade",
+      "dica": "Ar limpo, água pura e biodiversidade são exemplos de bens que pertencem a todos e devem ser preservados para todos."
+    },
+    {
+      "pergunta": "Qual a relação entre felicidade e consumo na perspectiva da sustentabilidade?",
+      "alternativas": [
+        "Felicidade não depende necessariamente do consumo material",
+        "Mais consumo sempre traz mais felicidade",
+        "Felicidade é incompatível com sustentabilidade",
+        "Consumo zero é a única opção"
+      ],
+      "resposta_correta": "Felicidade não depende necessariamente do consumo material",
+      "dica": "Estudos mostram que além de certo nível básico, mais bens materiais não aumentam significativamente a felicidade."
+    },
+    {
+      "pergunta": "O que é 'ética do cuidado' aplicada ao meio ambiente?",
+      "alternativas": [
+        "Abordagem que valoriza relações de cuidado e responsabilidade",
+        "Descuidar dos recursos naturais",
+        "Exploração sem limites",
+        "Indiferença ecológica"
+      ],
+      "resposta_correta": "Abordagem que valoriza relações de cuidado e responsabilidade",
+      "dica": "Assim como cuidamos de crianças e idosos, deveríamos estender esse cuidado à natureza que nos sustenta."
+    },
+    {
+      "pergunta": "Qual a contribuição do pensamento indígena para a filosofia ambiental?",
+      "alternativas": [
+        "Visões de interdependência e respeito à natureza",
+        "Defesa do desenvolvimento ilimitado",
+        "Antropocentrismo radical",
+        "Individualismo possessivo"
+      ],
+      "resposta_correta": "Visões de interdependência e respeito à natureza",
+      "dica": "Muitas culturas indígenas veem humanos como parte da teia da vida, não como senhores dela."
+    },
+    {
+      "pergunta": "O que significa 'princípio da precaução' na ética ambiental?",
+      "alternativas": [
+        "Agir com cautela diante de riscos ambientais incertos",
+        "Esperar certeza científica absoluta antes de agir",
+        "Ignorar possíveis danos futuros",
+        "Priorizar sempre o desenvolvimento econômico"
+      ],
+      "resposta_correta": "Agir com cautela diante de riscos ambientais incertos",
+      "dica": "Melhor prevenir do que remediar - especialmente quando os danos podem ser irreversíveis."
+    },
+    {
+      "pergunta": "Qual a crítica ao utilitarismo na questão ambiental?",
+      "alternativas": [
+        "Pode justificar sacrifícios ambientais por benefícios humanos",
+        "É muito radical na proteção ambiental",
+        "Ignora completamente os seres humanos",
+        "Defende direitos absolutos da natureza"
+      ],
+      "resposta_correta": "Pode justificar sacrifícios ambientais por benefícios humanos",
+      "dica": "Se apenas o bem-estar humano conta, a natureza pode ser sacrificada sempre que beneficie um número suficiente de pessoas."
+    },
+    {
+      "pergunta": "O que é 'cidadania ecológica'?",
+      "alternativas": [
+        "Exercício de direitos e deveres em relação ao meio ambiente",
+        "Passaporte para áreas naturais",
+        "Certificado ambiental",
+        "Isenção de impostos verdes"
+      ],
+      "resposta_correta": "Exercício de direitos e deveres em relação ao meio ambiente",
+      "dica": "Vai além da cidadania tradicional - inclui responsabilidades com seres vivos não-humanos e gerações futuras."
+    },
+    {
+      "pergunta": "Qual a relação entre liberdade e responsabilidade ambiental?",
+      "alternativas": [
+        "Liberdade individual encontra limites na responsabilidade coletiva",
+        "São conceitos completamente independentes",
+        "Responsabilidade limita excessivamente a liberdade",
+        "Liberdade absoluta não precisa de responsabilidade"
+      ],
+      "resposta_correta": "Liberdade individual encontra limites na responsabilidade coletiva",
+      "dica": "Minha liberdade de poluir termina onde começa o direito do outro a um ambiente saudável."
+    },
+    {
+      "pergunta": "O que significa 'sabedoria prática' (phronesis) na tomada de decisões ambientais?",
+      "alternativas": [
+        "Capacidade de julgar considerando múltiplos valores e contextos",
+        "Aplicação mecânica de regras",
+        "Decisões baseadas apenas em emoções",
+        "Ignorância deliberada dos fatos"
+      ],
+      "resposta_correta": "Capacidade de julgar considerando múltiplos valores e contextos",
+      "dica": "Equilibrar necessidades econômicas, sociais e ambientais requer mais que regras fixas - requer sabedoria prática."
+    },
+    {
+      "pergunta": "A 'Hipótese Gaia', proposta por James Lovelock, sugere que:",
+      "alternativas": [
+        "A Terra é apenas uma rocha inerte no espaço",
+        "Os seres humanos são superiores a todas as outras formas de vida",
+        "A biosfera terrestre funciona como um único organismo autorregulador",
+        "A exploração dos recursos naturais é ilimitada"
+      ],
+      "resposta_correta": "A biosfera terrestre funciona como um único organismo autorregulador",
+      "dica": "Essa hipótese vê o planeta como um sistema complexo e interconectado que mantém as condições para a vida."
+    }
+  ],
+  "sociologia": [
+    {
+      "pergunta": "Como a sociologia estuda as desigualdades no acesso a recursos naturais?",
+      "alternativas": [
+        "Analisando relações de poder e estruturas sociais",
+        "Apenas coletando dados estatísticos",
+        "Ignorando fatores históricos",
+        "Focando exclusivamente em aspectos biológicos"
+      ],
+      "resposta_correta": "Analisando relações de poder e estruturas sociais",
+      "dica": "A sociologia investiga como fatores como classe, raça e gênero influenciam quem tem acesso a recursos como água limpa e áreas verdes."
+    },
+    {
+      "pergunta": "O que é 'justiça ambiental'?",
+      "alternativas": [
+        "Distribuição equitativa de benefícios e ônus ambientais",
+        "Apenas leis de proteção ambiental",
+        "Políticas para empresas poluidoras",
+        "Preservação sem consideração social"
+      ],
+      "resposta_correta": "Distribuição equitativa de benefícios e ônus ambientais",
+      "dica": "Questiona por que comunidades pobres e minorias frequentemente sofrem mais com poluição e têm menos acesso a ambientes saudáveis."
+    },
+    {
+      "pergunta": "Qual conceito explica por que populações vulneráveis sofrem mais com problemas ambientais?",
+      "alternativas": [
+        "Injustiça ambiental",
+        "Seleção natural",
+        "Livre mercado",
+        "Meritocracia"
+      ],
+      "resposta_correta": "Injustiça ambiental",
+      "dica": "Mostra que a degradação ambiental não afeta a todos igualmente - geralmente recai mais sobre quem tem menos poder político e econômico."
+    },
+    {
+      "pergunta": "Como os movimentos sociais contribuem para a sustentabilidade?",
+      "alternativas": [
+        "Pressão por políticas públicas e mudanças culturais",
+        "Apenas através de protestos violentos",
+        "Ignorando questões ambientais",
+        "Mantendo o status quo"
+      ],
+      "resposta_correta": "Pressão por políticas públicas e mudanças culturais",
+      "dica": "Movimentos como o ambientalista e o de justiça climática forçam governos e empresas a considerar impactos ambientais."
+    },
+    {
+      "pergunta": "O que é 'consumo consciente' na perspectiva sociológica?",
+      "alternativas": [
+        "Prática que considera impactos sociais e ambientais das escolhas",
+        "Compra por impulso",
+        "Consumo de luxo exclusivo",
+        "Aquisição apenas de produtos baratos"
+      ],
+      "resposta_correta": "Prática que considera impactos sociais e ambientais das escolhas",
+      "dica": "Reconhece que cada compra é um voto pelo tipo de mundo que queremos - mais justo e sustentável ou não."
+    },
+    {
+      "pergunta": "Qual a relação entre capitalismo e crise ambiental?",
+      "alternativas": [
+        "Lógica de crescimento infinito conflita com limites planetários",
+        "Não existe relação entre eles",
+        "Capitalismo resolve automaticamente problemas ambientais",
+        "Crise ambiental é independente do sistema econômico"
+      ],
+      "resposta_correta": "Lógica de crescimento infinito conflita com limites planetários",
+      "dica": "O capitalismo precisa crescer constantemente, mas a Terra tem recursos finitos - esta é uma contradição fundamental."
+    },
+    {
+      "pergunta": "O que são 'comunidades tradicionais' na sociologia ambiental?",
+      "alternativas": [
+        "Grupos com modos de vida vinculados a territórios e saberes ancestrais",
+        "Populações urbanas modernas",
+        "Empresas multinacionais",
+        "Governos centrais"
+      ],
+      "resposta_correta": "Grupos com modos de vida vinculados a territórios e saberes ancestrais",
+      "dica": "Povos indígenas, quilombolas e outras comunidades que desenvolveram conhecimentos sobre uso sustentável dos recursos ao longo de gerações."
+    },
+    {
+      "pergunta": "Como a bioeconomia pode afetar as relações de trabalho?",
+      "alternativas": [
+        "Criando novos empregos e exigindo novas qualificações",
+        "Eliminando todos os postos de trabalho",
+        "Mantendo as mesmas profissões forever",
+        "Reduzindo a necessidade de educação"
+      ],
+      "resposta_correta": "Criando novos empregos e exigindo novas qualificações",
+      "dica": "Surgem profissões como técnico em energias renováveis, enquanto algumas tradicionais podem desaparecer."
+    },
+    {
+      "pergunta": "O que é 'modernização ecológica'?",
+      "alternativas": [
+        "Perspectiva que reconcilia desenvolvimento com proteção ambiental",
+        "Retorno ao primitivismo",
+        "Industrialização sem controles",
+        "Crescimento econômico ilimitado"
+      ],
+      "resposta_correta": "Perspectiva que reconcilia desenvolvimento com proteção ambiental",
+      "dica": "Acredita que inovação tecnológica e mudanças institucionais podem tornar o crescimento econômico compatível com sustentabilidade."
+    },
+    {
+      "pergunta": "Qual o papel da educação na transição para sociedades sustentáveis?",
+      "alternativas": [
+        "Formar cidadãos críticos e conscientes",
+        "Apenas transmitir conhecimentos técnicos",
+        "Manter padrões de consumo atuais",
+        "Ignorar questões ambientais"
+      ],
+      "resposta_correta": "Formar cidadãos críticos e conscientes",
+      "dica": "A educação ambiental desenvolve valores, habilidades e conhecimentos necessários para construir sociedades mais sustentáveis."
+    },
+    {
+      "pergunta": "O que significa 'democracia ambiental'?",
+      "alternativas": [
+        "Participação social nas decisões sobre meio ambiente",
+        "Governo de especialistas técnicos",
+        "Decisões exclusivamente empresariais",
+        "Ausência de regulamentação"
+      ],
+      "resposta_correta": "Participação social nas decisões sobre meio ambiente",
+      "dica": "Garante que comunidades afetadas por projetos tenham voz ativa nas decisões que impactam seu ambiente e qualidade de vida."
+    },
+    {
+      "pergunta": "Como a globalização afeta a governança ambiental?",
+      "alternativas": [
+        "Cria desafios que exigem cooperação internacional",
+        "Facilita soluções puramente locais",
+        "Elimina a necessidade de acordos globais",
+        "Não influencia políticas ambientais"
+      ],
+      "resposta_correta": "Cria desafios que exigem cooperação internacional",
+      "dica": "Problemas como mudança climática e poluição oceânica não respeitam fronteiras nacionais, exigindo ações coordenadas entre países."
+    },
+    {
+      "pergunta": "O que é 'conflito socioambiental'?",
+      "alternativas": [
+        "Disputas sobre acesso e uso de recursos naturais",
+        "Apenas desentendimentos pessoais",
+        "Competição esportiva em áreas naturais",
+        "Discussões acadêmicas teóricas"
+      ],
+      "resposta_correta": "Disputas sobre acesso e uso de recursos naturais",
+      "dica": "Como comunidades locais versus empresas mineradoras, ou agricultores versus preservacionistas."
+    },
+    {
+      "pergunta": "Qual a importância dos saberes tradicionais para a sustentabilidade?",
+      "alternativas": [
+        "Oferecem soluções testadas pelo tempo",
+        "São completamente obsoletos",
+        "Devem ser ignorados pela ciência",
+        "Impedem o progresso tecnológico"
+      ],
+      "resposta_correta": "Oferecem soluções testadas pelo tempo",
+      "dica": "Conhecimentos indígenas sobre plantas medicinais, manejo florestal e agricultura adaptada ao clima local podem complementar a ciência moderna."
+    },
+    {
+      "pergunta": "Como a sociologia estuda a transição para a bioeconomia?",
+      "alternativas": [
+        "Analisando mudanças institucionais e culturais necessárias",
+        "Apenas calculando custos financeiros",
+        "Ignorando resistências sociais",
+        "Focando exclusivamente em tecnologia"
+      ],
+      "resposta_correta": "Analisando mudanças institucionais e culturais necessárias",
+      "dica": "A transição não é só tecnológica - envolve mudar valores, leis, hábitos de consumo e relações econômicas."
+    },
+    {
+      "pergunta": "O conceito de 'gentrificação verde' refere-se a qual fenômeno social?",
+      "alternativas": [
+        "A criação de parques que beneficia igualmente todos os moradores",
+        "O aumento do custo de vida em bairros após melhorias ambientais, expulsando moradores de baixa renda",
+        "A poluição causada por áreas verdes mal planejadas",
+        "A diminuição do valor dos imóveis perto de parques"
+      ],
+      "resposta_correta": "O aumento do custo de vida em bairros após melhorias ambientais, expulsando moradores de baixa renda",
+      "dica": "Pense em como melhorias, mesmo as 'verdes', podem ter consequências sociais desiguais."
+    }
+  ]
+}
